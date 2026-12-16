@@ -1,12 +1,1 @@
-[
-  {
-    "message_id": "<samkitmehtallm/Anchorline/check-suites/CS_kwDOWV9Jgc8AAAAfYJ8z0w/1797441544@github.com>",
-    "direction": "in",
-    "at": "2026-12-16T17:22:04.105391+00:00",
-    "from_address": "\"samkitmehtallm\" <notifications@github.com>",
-    "to_address": "samkit_mehta@pg27.mesaschool.co",
-    "subject": "[samkitmehtallm/Anchorline] Run failed: pilot - correct-structure\r\n (dd9254e)",
-    "verified": false,
-    "acted_on": false
-  }
-]
+[]
