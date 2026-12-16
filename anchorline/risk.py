@@ -7,6 +7,7 @@ enforces it rather than hunting through the trading loop.
 """
 from __future__ import annotations
 
+import math
 from dataclasses import dataclass
 from datetime import date
 
@@ -55,9 +56,12 @@ def size_entry(
         return SizingResult(False, 0.0, f"{symbol} is already at the 10% portfolio cap")
 
     order_value = min(target_value, headroom, spendable_cash)
-    qty = round(order_value / price, 4)
+    # Alpaca rejects fractional quantities on bracket orders ("fractional orders
+    # must have order_class=simple") — every entry here is a bracket order (market
+    # buy + stop-loss + take-profit), so qty must be a whole share count.
+    qty = float(math.floor(order_value / price))
     if qty <= 0:
-        return SizingResult(False, 0.0, "sizing rounded to zero")
+        return SizingResult(False, 0.0, "sizing rounded to zero whole shares")
 
     return SizingResult(True, qty, "sized within 10% cap and cash reserve")
 

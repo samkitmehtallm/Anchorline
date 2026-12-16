@@ -34,6 +34,29 @@ def test_size_entry_respects_cash_reserve():
     assert "cash" in result.reason.lower()
 
 
+def test_size_entry_produces_whole_shares_for_bracket_orders():
+    # Alpaca rejects fractional quantities on bracket orders ("fractional orders
+    # must have order_class=simple") — every entry here is a bracket order, so
+    # qty must always come out as a whole number, never e.g. 18.4468.
+    result = risk.size_entry(
+        symbol="NVDA", price=905.4, equity=100_000, cash=100_000,
+        existing_position_value=0,
+    )
+    assert result.allowed
+    assert result.qty == float(int(result.qty))
+    assert result.qty > 0
+
+
+def test_size_entry_skips_when_it_floors_to_zero_shares():
+    # Entry budget too small to afford even one whole share at this price.
+    result = risk.size_entry(
+        symbol="BRK.A", price=900_000.0, equity=100_000, cash=100_000,
+        existing_position_value=0,
+    )
+    assert not result.allowed
+    assert "zero" in result.reason.lower()
+
+
 def test_planned_exit_date_skips_weekend():
     # Friday 2026-12-18 entry -> day 3 deadline should land on Tuesday (Mon is a trading day too)
     friday = date(2026, 12, 18)

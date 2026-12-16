@@ -126,7 +126,10 @@ class AlpacaBroker:
         stop_loss = round(price * (1 - stop_loss_pct), 2)
         body = {
             "symbol": symbol,
-            "qty": str(qty),
+            # Bracket orders require a whole-share quantity; format as a plain
+            # integer string ("18", not "18.0") so nothing on Alpaca's side
+            # second-guesses it as fractional.
+            "qty": str(int(qty)),
             "side": "buy",
             "type": "market",
             "time_in_force": "day",
