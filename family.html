@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<script>
+(function(){try{if(localStorage.getItem('anchorline-theme')==='dark')document.documentElement.setAttribute('data-theme','dark');}catch(e){}})();
+</script>
+<title>Anchorline Capital — Family View</title>
+<link rel="stylesheet" href="style.css" />
+<script src="config.js"></script>
+</head>
+<body>
+<div class="topbar">
+  <a class="brand" href="family.html">Anchorline Capital<small>News-driven pilot</small></a>
+  <div class="topbar-right">
+    <nav class="nav">
+      <a href="index.html">Investment head</a>
+      <a href="family.html">Family view</a>
+      <a href="owner.html">Owner</a>
+    </nav>
+    <div class="theme-toggle">
+      <button type="button" data-theme="light"><span class="swatch white"></span>White</button>
+      <button type="button" data-theme="dark"><span class="swatch black"></span>Black</button>
+    </div>
+  </div>
+</div>
+
+<main>
+  <h1>Your family's share</h1>
+  <p class="subtitle">
+    One representative view, used by each family's point of contact.
+    <select id="family-select" class="select-family"></select>
+  </p>
+
+  <div id="hero" class="grid"></div>
+
+  <div class="card">
+    <h2 id="trades-heading">Trades this pilot</h2>
+    <p class="subtitle" style="margin-bottom:12px">
+      Shown at the portfolio level — your family's dollar share scales with your allocation below.
+    </p>
+    <div class="table-wrap"><table id="trades-table"><thead><tr>
+      <th>Symbol</th><th>Status</th><th>Your share of entry</th><th>Your share of P&amp;L</th><th>Reason</th>
+    </tr></thead><tbody></tbody></table></div>
+    <div id="trades-empty" class="empty-state" hidden>No trades yet this pilot.</div>
+  </div>
+
+  <p class="disclaimer">
+    Family allocation shares are <strong>assumed equal</strong> across the 14 families for this pilot,
+    since the brief does not specify each family's actual contribution. Paper-trading pilot, pretend
+    money only — nothing here is investment advice.
+  </p>
+</main>
+<footer>Anchorline Capital pilot dashboard · family view</footer>
+
+<script src="app.js"></script>
+<script>
+(async function () {
+  const data = await loadAll();
+  const { trades, equity, families } = data;
+  const latest = latestEquity(equity);
+  const current = latest ? latest.equity : 100000;
+
+  const params = new URLSearchParams(location.search);
+  const select = document.getElementById("family-select");
+  for (const f of families) {
+    const opt = document.createElement("option");
+    opt.value = f.id;
+    opt.textContent = `${f.name} (${(f.share_pct * 100).toFixed(1)}%)`;
+    select.appendChild(opt);
+  }
+  const initial = params.get("f") && families.some(f => f.id === params.get("f"))
+    ? params.get("f") : (families[0] ? families[0].id : null);
+  if (initial) select.value = initial;
+  select.addEventListener("change", () => {
+    const url = new URL(location.href);
+    url.searchParams.set("f", select.value);
+    location.href = url.toString();
+  });
+
+  const family = families.find((f) => f.id === initial);
+  render(family);
+
+  function render(family) {
+    if (!family) {
+      document.getElementById("hero").innerHTML = `<div class="empty-state">No family data available yet.</div>`;
+      return;
+    }
+    const share = family.share_pct;
+    const yourValue = current * share;
+    const startValue = 100000 * share;
+    const ret = (yourValue - startValue) / startValue;
+    const yourPnl = totalPnl(trades) * share;
+
+    document.getElementById("hero").innerHTML = `
+      <div class="stat"><div class="label">Family</div><div class="value">${esc(family.name)}</div><div class="hint">${(share * 100).toFixed(2)}% of the portfolio</div></div>
+      <div class="stat"><div class="label">Your share's value</div><div class="value">${fmtUSD(yourValue, { cents: true })}</div><div class="hint">started at ${fmtUSD(startValue, { cents: true })}</div></div>
+      <div class="stat"><div class="label">Your return</div><div class="value ${pnlClass(ret)}">${fmtPct(ret)}</div></div>
+      <div class="stat"><div class="label">Your share of realized P&amp;L</div><div class="value ${pnlClass(yourPnl)}">${fmtUSD(yourPnl, { cents: true })}</div></div>
+    `;
+
+    const body = document.querySelector("#trades-table tbody");
+    body.innerHTML = "";
+    if (!trades.length) document.getElementById("trades-empty").hidden = false;
+    for (const t of [...trades].reverse()) {
+      const yourEntry = (t.qty * (t.entry_price || 0)) * share;
+      const yourTradePnl = t.pnl != null ? t.pnl * share : null;
+      body.insertAdjacentHTML("beforeend", `<tr>
+        <td><strong>${esc(t.symbol)}</strong></td>
+        <td>${pillForStatus(t.status)}</td>
+        <td class="num">${fmtUSD(yourEntry, { cents: true })}</td>
+        <td class="num ${pnlClass(yourTradePnl)}">${yourTradePnl != null ? fmtUSD(yourTradePnl, { cents: true }) : "—"}</td>
+        <td class="reason">${esc(t.reason)}</td>
+      </tr>`);
+    }
+  }
+})();
+</script>
+</body>
+</html>

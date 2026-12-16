@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<script>
+(function(){try{if(localStorage.getItem('anchorline-theme')==='dark')document.documentElement.setAttribute('data-theme','dark');}catch(e){}})();
+</script>
+<title>Anchorline Capital — Owner Summary</title>
+<link rel="stylesheet" href="style.css" />
+<script src="config.js"></script>
+</head>
+<body>
+<div class="topbar">
+  <a class="brand" href="owner.html">Anchorline Capital<small>News-driven pilot</small></a>
+  <div class="topbar-right">
+    <nav class="nav">
+      <a href="index.html">Investment head</a>
+      <a href="family.html">Family view</a>
+      <a href="owner.html">Owner</a>
+    </nav>
+    <div class="theme-toggle">
+      <button type="button" data-theme="light"><span class="swatch white"></span>White</button>
+      <button type="button" data-theme="dark"><span class="swatch black"></span>Black</button>
+    </div>
+  </div>
+</div>
+
+<main>
+  <h1>How the pilot is doing</h1>
+  <p class="subtitle">For Mr Anand — the headline numbers, in plain terms.</p>
+
+  <div id="hero" class="grid"></div>
+
+  <div class="card">
+    <h2>In one line</h2>
+    <p id="plain-summary" class="muted">Loading…</p>
+  </div>
+
+  <div class="card">
+    <h2>Current risk</h2>
+    <div id="risk-grid" class="grid"></div>
+  </div>
+
+  <p class="disclaimer">
+    Paper-trading pilot with pretend money ($100,000 starting balance) at a free Alpaca paper account.
+    Prices are real; nothing here is real money, and nothing here is investment advice.
+  </p>
+</main>
+<footer>Anchorline Capital pilot dashboard · owner view</footer>
+
+<script src="app.js"></script>
+<script>
+(async function () {
+  const { trades, equity } = await loadAll();
+  const latest = latestEquity(equity);
+  const start = 100000;
+  const current = latest ? latest.equity : start;
+  const ret = (current - start) / start;
+  const completed = closedTrades(trades).length;
+  const open = openPositions(trades);
+  const openValue = open.reduce((s, t) => s + (t.qty * (t.entry_price || 0)), 0);
+  const exposurePct = current ? openValue / current : 0;
+  const cash = latest ? latest.cash : start;
+  const cashPct = current ? cash / current : 1;
+
+  document.getElementById("hero").innerHTML = `
+    <div class="stat">
+      <div class="label">Portfolio value</div>
+      <div class="value">${fmtUSD(current)}</div>
+      <div class="hint">started at ${fmtUSD(start)}</div>
+    </div>
+    <div class="stat">
+      <div class="label">Return so far</div>
+      <div class="value ${pnlClass(ret)}">${fmtPct(ret)}</div>
+      <div class="hint">${pnlClass(ret) === "up" ? "up" : pnlClass(ret) === "down" ? "down" : "flat"} since the pilot started</div>
+    </div>
+    <div class="stat">
+      <div class="label">Completed trades</div>
+      <div class="value">${completed}</div>
+      <div class="hint">committee target: 20 by pilot end</div>
+    </div>
+    <div class="stat">
+      <div class="label">Open positions</div>
+      <div class="value">${open.length}</div>
+      <div class="hint">each sized under 10% of the portfolio</div>
+    </div>
+  `;
+
+  const summaryWord = ret > 0.005 ? "up" : ret < -0.005 ? "down" : "roughly flat";
+  document.getElementById("plain-summary").textContent =
+    `The $100,000 practice portfolio is ${summaryWord} ${Math.abs(ret * 100).toFixed(1)}% ` +
+    `since the pilot began, across ${completed} completed trade(s) and ${open.length} open position(s). ` +
+    `All money here is pretend — this is a learning pilot, not real trading.`;
+
+  document.getElementById("risk-grid").innerHTML = `
+    <div class="stat">
+      <div class="label">Invested in open positions</div>
+      <div class="value">${fmtShare(exposurePct)}</div>
+      <div class="hint">of current portfolio value</div>
+    </div>
+    <div class="stat">
+      <div class="label">Cash on hand</div>
+      <div class="value">${fmtShare(cashPct)}</div>
+      <div class="hint">reserve floor is enforced automatically</div>
+    </div>
+    <div class="stat">
+      <div class="label">Largest single position</div>
+      <div class="value">${open.length ? fmtShare(Math.max(...open.map(t => (t.qty * (t.entry_price||0)) / current))) : "—"}</div>
+      <div class="hint">hard cap: 10% of the portfolio</div>
+    </div>
+  `;
+})();
+</script>
+</body>
+</html>
