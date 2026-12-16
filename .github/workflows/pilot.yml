@@ -56,7 +56,7 @@ jobs:
             echo "mode=trade" >> "$GITHUB_OUTPUT"
           fi
 
-      - name: Run
+      - name: Run and commit (retries on a concurrent-push race)
         env:
           ALPACA_API_KEY: ${{ secrets.ALPACA_API_KEY }}
           ALPACA_SECRET_KEY: ${{ secrets.ALPACA_SECRET_KEY }}
@@ -70,12 +70,28 @@ jobs:
           PILOT_START: ${{ vars.PILOT_START }}
           PILOT_END: ${{ vars.PILOT_END }}
           DRY_RUN: ${{ (github.event_name == 'workflow_dispatch' && inputs.dry_run == 'true') && '1' || '' }}
-        run: python -m anchorline.run ${{ steps.mode.outputs.mode }}
-
-      - name: Commit updated state
+          MODE: ${{ steps.mode.outputs.mode }}
         run: |
           git config user.name "anchorline-pilot-bot"
           git config user.email "actions@users.noreply.github.com"
-          git add data/
-          git diff --cached --quiet || git commit -m "state: ${{ steps.mode.outputs.mode }} run $(date -u +%Y-%m-%dT%H:%M:%SZ)"
-          git push
+          for attempt in 1 2 3; do
+            python -m anchorline.run "$MODE"
+            git add data/
+            if git diff --cached --quiet; then
+              echo "nothing to commit"
+              exit 0
+            fi
+            git commit -m "state: $MODE run $(date -u +%Y-%m-%dT%H:%M:%SZ)"
+            if git push; then
+              exit 0
+            fi
+            echo "push rejected (attempt $attempt) — another run landed first; resyncing and retrying"
+            # anchorline.run is explicitly idempotent (dedup via news_seen.json,
+            # no double-trading, no double-report), so discarding this attempt's
+            # commit and rerunning against the now-current remote state is safe —
+            # unlike a textual git merge of the JSON state files, which isn't.
+            git fetch origin "$GITHUB_REF_NAME"
+            git reset --hard "origin/$GITHUB_REF_NAME"
+          done
+          echo "::error::failed to land state after 3 attempts"
+          exit 1
