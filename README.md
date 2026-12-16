@@ -1,5 +1,10 @@
 # Anchorline Capital — news-driven trading pilot
 
+**Live dashboard:** https://anchorline-capital-sigma.vercel.app/dashboard/index.html
+(currently showing the zero-state — it's a static snapshot deployed ahead of the
+pilot; see **Keeping the live dashboard in sync** below for how it updates once the
+agent is running.)
+
 An autonomous system that reads public news and SEC filings, opens short-term long
 positions in US stocks **only** when a specific news event justifies one, and closes
 them within three trading days. It trades a **paper** Alpaca account ($100,000 of
@@ -107,9 +112,21 @@ by design, but enough to show the pilot's real operating cost.
    `DASHBOARD_URL`, `PILOT_START`, `PILOT_END`.
 
 5. Run once manually: Actions → pilot → Run workflow (tick *dry run* first).
-6. Deploy `dashboard/` as a static site (Vercel, GitHub Pages, etc.) and set
-   `DASHBOARD_URL` to its address; update `dashboard/config.js` per the comment there
-   if the dashboard is hosted separately from `data/`.
+6. Point the live dashboard at this repo's data (see below), and set `DASHBOARD_URL`
+   to its address.
+
+## Keeping the live dashboard in sync
+
+A snapshot of `dashboard/` + `data/` is already deployed at
+https://anchorline-capital-sigma.vercel.app — this was pushed directly from this
+build, ahead of any GitHub repo, so right now it only shows the empty-state seed
+data. Once you've pushed this project to your own GitHub repo, connect that same
+Vercel project to it (Vercel dashboard → Project → Settings → Git → Connect) so
+every commit the pilot's GitHub Action makes to `data/*.json` triggers a fresh
+deploy automatically — no manual redeploy needed after that. If you'd rather host
+the dashboard somewhere else entirely (GitHub Pages, Netlify, etc.), any static
+host works the same way; just update `dashboard/config.js` per the comment there
+if `dashboard/` and `data/` end up served from different places.
 
 ## Testing
 
