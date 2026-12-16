@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Anchorline Capital — Investment Head</title>
+<link rel="stylesheet" href="style.css" />
+<script src="config.js"></script>
+</head>
+<body>
+<div class="topbar">
+  <a class="brand" href="index.html">Anchorline Capital<small>News-driven pilot</small></a>
+  <nav class="nav">
+    <a href="index.html">Investment head</a>
+    <a href="family.html">Family view</a>
+    <a href="owner.html">Owner</a>
+  </nav>
+</div>
+
+<main>
+  <h1>Full pilot record</h1>
+  <p class="subtitle">For Karthik — every trade, its reason, source trust, rule changes, emails and running cost.</p>
+
+  <div id="hero" class="grid"></div>
+
+  <div class="card">
+    <h2>Open positions</h2>
+    <div class="table-wrap"><table id="open-table"><thead><tr>
+      <th>Symbol</th><th>Qty</th><th>Entry price</th><th>Entered</th><th>Exit deadline</th><th>Reason &amp; source</th>
+    </tr></thead><tbody></tbody></table></div>
+    <div id="open-empty" class="empty-state" hidden>No open positions right now.</div>
+  </div>
+
+  <div class="card">
+    <h2>All trades</h2>
+    <div class="table-wrap"><table id="trades-table"><thead><tr>
+      <th>Symbol</th><th>Status</th><th>Qty</th><th>Entry</th><th>Exit</th><th>P&amp;L</th><th>Reason &amp; news</th><th>Exit reason</th>
+    </tr></thead><tbody></tbody></table></div>
+    <div id="trades-empty" class="empty-state" hidden>No trades yet — a quiet day can pass without one.</div>
+  </div>
+
+  <div class="card">
+    <h2>Learned source trust</h2>
+    <p class="subtitle" style="margin-bottom:12px">Updated after every closed trade. A source that keeps leading the system wrong counts for less over time.</p>
+    <div class="table-wrap"><table id="trust-table"><thead><tr>
+      <th>Source</th><th>Event type</th><th>Trust</th><th>Wins</th><th>Losses</th>
+    </tr></thead><tbody></tbody></table></div>
+  </div>
+
+  <div class="card">
+    <h2>Rule changes from Karthik's emails</h2>
+    <div class="table-wrap"><table id="rules-table"><thead><tr>
+      <th>Received</th><th>Subject</th><th>Applied</th>
+    </tr></thead><tbody></tbody></table></div>
+    <div id="rules-empty" class="empty-state" hidden>No rule changes received yet.</div>
+  </div>
+
+  <div class="card">
+    <h2>Email activity</h2>
+    <div class="table-wrap"><table id="emails-table"><thead><tr>
+      <th>Direction</th><th>When</th><th>From</th><th>Subject</th><th>Verified</th>
+    </tr></thead><tbody></tbody></table></div>
+  </div>
+
+  <div class="card">
+    <h2>Running cost</h2>
+    <div class="table-wrap"><table id="costs-table"><thead><tr>
+      <th>Date</th><th>LLM calls</th><th>Estimated cost</th>
+    </tr></thead><tbody></tbody></table></div>
+  </div>
+
+  <p class="disclaimer">
+    Paper-trading pilot, $100,000 of pretend money at a free Alpaca paper account. Prices are real;
+    nothing here is real money, and nothing here is investment advice.
+  </p>
+</main>
+<footer>Anchorline Capital pilot dashboard · investment head view</footer>
+
+<script src="app.js"></script>
+<script>
+(async function () {
+  const data = await loadAll();
+  const { trades, equity, sources, ruleChanges, emails, costs } = data;
+  const latest = latestEquity(equity);
+  const current = latest ? latest.equity : 100000;
+  const ret = (current - 100000) / 100000;
+  const completed = closedTrades(trades).length;
+  const open = openPositions(trades);
+
+  document.getElementById("hero").innerHTML = `
+    <div class="stat"><div class="label">Portfolio value</div><div class="value">${fmtUSD(current)}</div></div>
+    <div class="stat"><div class="label">Return</div><div class="value ${pnlClass(ret)}">${fmtPct(ret)}</div></div>
+    <div class="stat"><div class="label">Completed trades</div><div class="value">${completed}</div><div class="hint">target: 20</div></div>
+    <div class="stat"><div class="label">Open positions</div><div class="value">${open.length}</div></div>
+    <div class="stat"><div class="label">Cash</div><div class="value">${latest ? fmtUSD(latest.cash) : "—"}</div></div>
+  `;
+
+  const openBody = document.querySelector("#open-table tbody");
+  if (!open.length) document.getElementById("open-empty").hidden = false;
+  for (const t of open) {
+    openBody.insertAdjacentHTML("beforeend", `<tr>
+      <td><strong>${esc(t.symbol)}</strong></td>
+      <td class="num">${esc(t.qty)}</td>
+      <td class="num">${fmtUSD(t.entry_price, { cents: true })}</td>
+      <td>${fmtDate(t.entry_time)}</td>
+      <td>${esc(t.planned_exit_date)}</td>
+      <td class="reason">${esc(t.reason)}<br>${safeLink(t.news_url, t.headline)} <span class="badge-source">${esc(t.source)}</span></td>
+    </tr>`);
+  }
+
+  const tradesBody = document.querySelector("#trades-table tbody");
+  if (!trades.length) document.getElementById("trades-empty").hidden = false;
+  for (const t of [...trades].reverse()) {
+    tradesBody.insertAdjacentHTML("beforeend", `<tr>
+      <td><strong>${esc(t.symbol)}</strong></td>
+      <td>${pillForStatus(t.status)}</td>
+      <td class="num">${esc(t.qty)}</td>
+      <td class="num">${fmtUSD(t.entry_price, { cents: true })}</td>
+      <td class="num">${t.exit_price != null ? fmtUSD(t.exit_price, { cents: true }) : "—"}</td>
+      <td class="num ${pnlClass(t.pnl)}">${t.pnl != null ? fmtUSD(t.pnl, { cents: true }) + " (" + fmtPct(t.pnl_pct) + ")" : "—"}</td>
+      <td class="reason">${esc(t.reason)}<br>${safeLink(t.news_url, t.headline)} <span class="badge-source">${esc(t.source)}</span></td>
+      <td class="muted">${esc(t.exit_reason || "—")}</td>
+    </tr>`);
+  }
+
+  const trustBody = document.querySelector("#trust-table tbody");
+  for (const s of sources) {
+    trustBody.insertAdjacentHTML("beforeend", `<tr>
+      <td>${esc(s.source)}</td>
+      <td>${esc(s.event_type)}</td>
+      <td class="num">${(s.trust * 100).toFixed(1)}%</td>
+      <td class="num up">${Number(s.wins).toFixed(1)}</td>
+      <td class="num down">${Number(s.losses).toFixed(1)}</td>
+    </tr>`);
+  }
+  if (!sources.length) {
+    trustBody.insertAdjacentHTML("beforeend",
+      `<tr><td colspan="5" class="empty-state">No closed trades yet — every source starts neutral at 50%.</td></tr>`);
+  }
+
+  const rulesBody = document.querySelector("#rules-table tbody");
+  if (!ruleChanges.length) document.getElementById("rules-empty").hidden = false;
+  for (const c of [...ruleChanges].reverse()) {
+    rulesBody.insertAdjacentHTML("beforeend", `<tr>
+      <td>${fmtDate(c.received_at)}</td>
+      <td>${esc(c.subject)}</td>
+      <td class="reason">${esc(c.note)}</td>
+    </tr>`);
+  }
+
+  const emailsBody = document.querySelector("#emails-table tbody");
+  for (const e of [...emails].reverse().slice(0, 50)) {
+    emailsBody.insertAdjacentHTML("beforeend", `<tr>
+      <td>${e.direction === "in" ? "Inbound" : "Outbound"}</td>
+      <td>${fmtDate(e.at)}</td>
+      <td>${esc(e.from_address)}</td>
+      <td>${esc(e.subject)}</td>
+      <td>${e.verified === true ? '<span class="pill verified">verified</span>'
+            : e.verified === false ? '<span class="pill down">unverified</span>' : "—"}</td>
+    </tr>`);
+  }
+
+  const costsBody = document.querySelector("#costs-table tbody");
+  for (const c of [...costs].reverse()) {
+    costsBody.insertAdjacentHTML("beforeend", `<tr>
+      <td>${esc(c.date)}</td>
+      <td class="num">${esc(c.llm_calls)}</td>
+      <td class="num">${fmtUSD(c.estimated_usd, { cents: true })}</td>
+    </tr>`);
+  }
+})();
+</script>
+</body>
+</html>

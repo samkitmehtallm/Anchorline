@@ -1,0 +1,16 @@
+[
+  { "id": "F01", "name": "Family 01", "contact_email": "f01@anchorline.test", "share_pct": 0.0714 },
+  { "id": "F02", "name": "Family 02", "contact_email": "f02@anchorline.test", "share_pct": 0.0714 },
+  { "id": "F03", "name": "Family 03", "contact_email": "f03@anchorline.test", "share_pct": 0.0714 },
+  { "id": "F04", "name": "Family 04", "contact_email": "f04@anchorline.test", "share_pct": 0.0714 },
+  { "id": "F05", "name": "Family 05", "contact_email": "f05@anchorline.test", "share_pct": 0.0714 },
+  { "id": "F06", "name": "Family 06", "contact_email": "f06@anchorline.test", "share_pct": 0.0714 },
+  { "id": "F07", "name": "Family 07", "contact_email": "f07@anchorline.test", "share_pct": 0.0714 },
+  { "id": "F08", "name": "Family 08", "contact_email": "f08@anchorline.test", "share_pct": 0.0715 },
+  { "id": "F09", "name": "Family 09", "contact_email": "f09@anchorline.test", "share_pct": 0.0714 },
+  { "id": "F10", "name": "Family 10", "contact_email": "f10@anchorline.test", "share_pct": 0.0714 },
+  { "id": "F11", "name": "Family 11", "contact_email": "f11@anchorline.test", "share_pct": 0.0714 },
+  { "id": "F12", "name": "Family 12", "contact_email": "f12@anchorline.test", "share_pct": 0.0714 },
+  { "id": "F13", "name": "Family 13", "contact_email": "f13@anchorline.test", "share_pct": 0.0714 },
+  { "id": "F14", "name": "Family 14", "contact_email": "f14@anchorline.test", "share_pct": 0.0715 }
+]

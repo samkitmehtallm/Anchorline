@@ -1,0 +1,81 @@
+name: pilot
+
+on:
+  schedule:
+    # Every 10 minutes, 24/7 — the US market is open roughly 19:00-01:30 IST,
+    # crossing midnight UTC, so a single always-on schedule is simpler and
+    # safer than trying to window cron around that. trade.py itself checks
+    # the pilot window and does nothing destructive outside it.
+    - cron: "*/10 * * * *"
+    # Daily evening report — 13:15 UTC = 18:45 IST, before the ~19:00 IST open.
+    - cron: "15 13 * * *"
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "trade or report"
+        required: true
+        default: "trade"
+        type: choice
+        options: ["trade", "report"]
+      dry_run:
+        description: "Dry run (no real orders/emails)"
+        required: false
+        default: false
+        type: boolean
+
+permissions:
+  contents: write
+
+concurrency:
+  group: anchorline-pilot
+  cancel-in-progress: false
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - run: pip install -r requirements.txt
+
+      - name: Determine mode
+        id: mode
+        run: |
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+            echo "mode=${{ inputs.mode }}" >> "$GITHUB_OUTPUT"
+          elif [ "${{ github.event.schedule }}" = "15 13 * * *" ]; then
+            echo "mode=report" >> "$GITHUB_OUTPUT"
+          else
+            echo "mode=trade" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Run
+        env:
+          ALPACA_API_KEY: ${{ secrets.ALPACA_API_KEY }}
+          ALPACA_SECRET_KEY: ${{ secrets.ALPACA_SECRET_KEY }}
+          GMAIL_ADDRESS: ${{ secrets.GMAIL_ADDRESS }}
+          GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
+          LLM_API_KEY: ${{ secrets.LLM_API_KEY }}
+          LLM_PROVIDER: ${{ vars.LLM_PROVIDER }}
+          LLM_MODEL: ${{ vars.LLM_MODEL }}
+          LLM_BASE_URL: ${{ vars.LLM_BASE_URL }}
+          DASHBOARD_URL: ${{ vars.DASHBOARD_URL }}
+          PILOT_START: ${{ vars.PILOT_START }}
+          PILOT_END: ${{ vars.PILOT_END }}
+          DRY_RUN: ${{ (github.event_name == 'workflow_dispatch' && inputs.dry_run) && '1' || '' }}
+        run: python -m anchorline.run ${{ steps.mode.outputs.mode }}
+
+      - name: Commit updated state
+        run: |
+          git config user.name "anchorline-pilot-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add data/
+          git diff --cached --quiet || git commit -m "state: ${{ steps.mode.outputs.mode }} run $(date -u +%Y-%m-%dT%H:%M:%SZ)"
+          git push
