@@ -1,1 +1,24 @@
-[]
+[
+  {
+    "id": "d1017602",
+    "symbol": "AAPL",
+    "news_id": "4aa7c487cd8b45eb",
+    "source": "alpaca",
+    "event_type": "other",
+    "headline": "Apple and Micron Sign $8.5 Billion Agreement for U.S.-Made Memory",
+    "news_url": "https://stockhouse.com/news/newswire/2026/12/16/micron-and-apple-sign-deals-for-modem-memory-made-virginia",
+    "reason": "Rule-based fallback: headline matches a known positive-catalyst pattern. (LLM call failed or returned unusable output; conservative fallback used.)",
+    "entry_order_id": "f23a1b14-894d-4869-aa95-7cf7c26c6d18",
+    "exit_order_id": null,
+    "qty": 18.0,
+    "entry_price": 325.745,
+    "exit_price": null,
+    "entry_time": "2026-12-16T17:45:13.469077+00:00",
+    "exit_time": null,
+    "planned_exit_date": "2026-12-18",
+    "status": "open",
+    "pnl": null,
+    "pnl_pct": null,
+    "exit_reason": null
+  }
+]
