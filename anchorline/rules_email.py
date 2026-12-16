@@ -14,13 +14,9 @@ Two parsers run on every verified message:
 """
 from __future__ import annotations
 
-import json
 import re
 
-import requests
-
-from anchorline import rules
-from anchorline import config
+from anchorline import llm_client, rules
 
 _PCT = r"(\d+(?:\.\d+)?)\s*%"
 
@@ -63,29 +59,8 @@ def _regex_pass(body: str) -> list[tuple[str, float]]:
 
 
 def _llm_pass(body: str) -> dict:
-    if not config.SETTINGS.llm_api_key:
-        return {"changes": [], "standing_instructions": []}
-    try:
-        resp = requests.post(
-            "https://api.anthropic.com/v1/messages",
-            headers={
-                "x-api-key": config.SETTINGS.llm_api_key,
-                "anthropic-version": "2023-06-01",
-                "content-type": "application/json",
-            },
-            json={
-                "model": config.SETTINGS.llm_model or "claude-sonnet-5",
-                "max_tokens": 400,
-                "system": _LLM_SYSTEM,
-                "messages": [{"role": "user", "content": body[:2000]}],
-            },
-            timeout=30,
-        )
-        resp.raise_for_status()
-        text = resp.json()["content"][0]["text"]
-        return json.loads(text[text.find("{"): text.rfind("}") + 1])
-    except Exception:  # noqa: BLE001 — a parsing miss just means fewer fields recognized
-        return {"changes": [], "standing_instructions": []}
+    result, _ = llm_client.call(_LLM_SYSTEM, body[:2000], max_tokens=400)
+    return result or {"changes": [], "standing_instructions": []}
 
 
 def parse_and_apply(body: str) -> dict:
