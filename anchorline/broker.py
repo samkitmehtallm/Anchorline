@@ -66,14 +66,20 @@ class AlpacaBroker:
 
     # --- account / lockdown ---------------------------------------------
     def get_account(self) -> Account:
+        """Only equity/cash/buying_power/portfolio_value are load-bearing for
+        risk.py's sizing math, so only those are required. Alpaca's account
+        payload has varied in which optional flags it includes across accounts
+        (e.g. ``pattern_day_trader`` missing entirely on some paper accounts);
+        treat those as informational and default them rather than crashing
+        the whole run over a field this code doesn't actually depend on."""
         d = self._req("GET", "/v2/account")
         return Account(
             equity=float(d["equity"]),
             cash=float(d["cash"]),
             buying_power=float(d["buying_power"]),
             portfolio_value=float(d["portfolio_value"]),
-            pattern_day_trader=bool(d["pattern_day_trader"]),
-            trading_blocked=bool(d["trading_blocked"]),
+            pattern_day_trader=bool(d.get("pattern_day_trader", False)),
+            trading_blocked=bool(d.get("trading_blocked", False)),
         )
 
     def lock_down_account(self) -> None:
