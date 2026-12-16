@@ -14,12 +14,12 @@
     "entry_price": 325.26,
     "exit_price": null,
     "entry_time": "2026-12-16T17:23:19.953903+00:00",
-    "exit_time": null,
+    "exit_time": "2026-12-16T17:25:01.810358+00:00",
     "planned_exit_date": "2026-12-18",
-    "status": "open",
+    "status": "closed",
     "pnl": null,
     "pnl_pct": null,
-    "exit_reason": null
+    "exit_reason": "broker-side stop or target filled"
   },
   {
     "id": "83c15f8f",
@@ -36,11 +36,11 @@
     "entry_price": 423.67,
     "exit_price": null,
     "entry_time": "2026-12-16T17:23:20.634042+00:00",
-    "exit_time": null,
+    "exit_time": "2026-12-16T17:25:01.946984+00:00",
     "planned_exit_date": "2026-12-18",
-    "status": "open",
+    "status": "closed",
     "pnl": null,
     "pnl_pct": null,
-    "exit_reason": null
+    "exit_reason": "broker-side stop or target filled"
   }
 ]
