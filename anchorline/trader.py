@@ -13,7 +13,7 @@ from datetime import date, datetime, timezone
 
 from anchorline import costs, risk, rules, storage, trust
 from anchorline.broker import AlpacaBroker, BrokerError
-from anchorline.clock import iso_now
+from anchorline.clock import iso_now, parse_iso
 from anchorline import config
 from anchorline.decide import decide
 from anchorline.models import Trade
@@ -87,7 +87,7 @@ def enforce_exit_rules(broker: AlpacaBroker) -> list[Trade]:
             continue
         deadline_date = date.fromisoformat(t.planned_exit_date) if t.planned_exit_date else None
         if deadline_date and risk.is_past_deadline(
-            datetime.fromisoformat(t.entry_time).date(), today
+            parse_iso(t.entry_time).date(), today
         ):
             pos = broker.get_position(t.symbol)
             if pos is None:
@@ -180,7 +180,6 @@ def generate_entries(broker: AlpacaBroker, trading_days_elapsed: int, trading_da
             equity=account.equity,
             cash=account.cash,
             existing_position_value=(pos.market_value if pos else 0.0),
-            open_positions_value=sum(p.market_value for p in broker.list_positions()),
         )
         if not sizing.allowed:
             log.info("skipped entry in %s: %s", d.symbol, sizing.reason)

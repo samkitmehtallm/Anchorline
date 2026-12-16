@@ -8,7 +8,7 @@ from anchorline import risk, rules
 def test_size_entry_respects_10pct_cap():
     result = risk.size_entry(
         symbol="AAPL", price=200.0, equity=100_000, cash=100_000,
-        existing_position_value=9_000, open_positions_value=9_000,
+        existing_position_value=9_000,
     )
     assert result.allowed
     # Cap is 10% = $10,000; already holding $9,000, so headroom is $1,000 -> 5 shares
@@ -18,7 +18,7 @@ def test_size_entry_respects_10pct_cap():
 def test_size_entry_blocks_when_already_at_cap():
     result = risk.size_entry(
         symbol="AAPL", price=200.0, equity=100_000, cash=100_000,
-        existing_position_value=10_000, open_positions_value=10_000,
+        existing_position_value=10_000,
     )
     assert not result.allowed
     assert "10%" in result.reason
@@ -28,7 +28,7 @@ def test_size_entry_respects_cash_reserve():
     # Reserve is 10% of equity = $10,000; only $9,500 cash left -> nothing spendable
     result = risk.size_entry(
         symbol="AAPL", price=200.0, equity=100_000, cash=9_500,
-        existing_position_value=0, open_positions_value=0,
+        existing_position_value=0,
     )
     assert not result.allowed
     assert "cash" in result.reason.lower()

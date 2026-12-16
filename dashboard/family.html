@@ -3,6 +3,9 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<script>
+(function(){try{if(localStorage.getItem('anchorline-theme')==='dark')document.documentElement.setAttribute('data-theme','dark');}catch(e){}})();
+</script>
 <title>Anchorline Capital — Family View</title>
 <link rel="stylesheet" href="style.css" />
 <script src="config.js"></script>
@@ -10,11 +13,17 @@
 <body>
 <div class="topbar">
   <a class="brand" href="family.html">Anchorline Capital<small>News-driven pilot</small></a>
-  <nav class="nav">
-    <a href="index.html">Investment head</a>
-    <a href="family.html">Family view</a>
-    <a href="owner.html">Owner</a>
-  </nav>
+  <div class="topbar-right">
+    <nav class="nav">
+      <a href="index.html">Investment head</a>
+      <a href="family.html">Family view</a>
+      <a href="owner.html">Owner</a>
+    </nav>
+    <div class="theme-toggle">
+      <button type="button" data-theme="light"><span class="swatch white"></span>White</button>
+      <button type="button" data-theme="dark"><span class="swatch black"></span>Black</button>
+    </div>
+  </div>
 </div>
 
 <main>

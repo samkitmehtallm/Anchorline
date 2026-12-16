@@ -7,17 +7,17 @@ from __future__ import annotations
 from datetime import date, datetime, timezone
 
 from anchorline import costs, mailer, storage
-from anchorline.clock import IST, now_et
+from anchorline.clock import IST, now_et, parse_iso
 
 
 def _today_trades(trades: list[dict], today: date) -> tuple[list[dict], list[dict]]:
     opened_today = [
         t for t in trades
-        if t.get("entry_time") and datetime.fromisoformat(t["entry_time"]).astimezone(IST).date() == today
+        if t.get("entry_time") and parse_iso(t["entry_time"]).astimezone(IST).date() == today
     ]
     closed_today = [
         t for t in trades
-        if t.get("exit_time") and datetime.fromisoformat(t["exit_time"]).astimezone(IST).date() == today
+        if t.get("exit_time") and parse_iso(t["exit_time"]).astimezone(IST).date() == today
     ]
     return opened_today, closed_today
 

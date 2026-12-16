@@ -38,7 +38,6 @@ def size_entry(
     equity: float,
     cash: float,
     existing_position_value: float,
-    open_positions_value: float,
 ) -> SizingResult:
     if price <= 0:
         return SizingResult(False, 0.0, "no valid price")

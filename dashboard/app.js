@@ -111,4 +111,30 @@ function setActiveNav() {
   });
 }
 
-document.addEventListener("DOMContentLoaded", setActiveNav);
+// Theme: two choices, white background or black background. The choice is
+// applied as early as possible (see the inline snippet in each page's <head>)
+// to avoid a flash of the wrong theme; this just wires up the toggle buttons
+// and keeps them in sync with whatever is currently applied.
+const THEME_KEY = "anchorline-theme";
+
+function applyTheme(theme) {
+  document.documentElement.setAttribute("data-theme", theme);
+  try { localStorage.setItem(THEME_KEY, theme); } catch (err) { /* private browsing, etc. */ }
+  document.querySelectorAll(".theme-toggle button").forEach((btn) => {
+    btn.classList.toggle("active", btn.dataset.theme === theme);
+  });
+}
+
+function initThemeToggle() {
+  let saved = "light";
+  try { saved = localStorage.getItem(THEME_KEY) || "light"; } catch (err) { /* ignore */ }
+  document.querySelectorAll(".theme-toggle button").forEach((btn) => {
+    btn.classList.toggle("active", btn.dataset.theme === saved);
+    btn.addEventListener("click", () => applyTheme(btn.dataset.theme));
+  });
+}
+
+document.addEventListener("DOMContentLoaded", () => {
+  setActiveNav();
+  initThemeToggle();
+});

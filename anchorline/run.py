@@ -16,7 +16,7 @@ from datetime import datetime
 
 from anchorline import inbox, report, storage, trader
 from anchorline.broker import AlpacaBroker
-from anchorline.clock import IST, now_et, is_trading_day, trading_days_between
+from anchorline.clock import IST, now_et, is_trading_day, trading_days_between, parse_iso
 from anchorline import config
 
 logging.basicConfig(level=logging.INFO, format="%(asctime)s %(levelname)s %(name)s: %(message)s")
@@ -101,7 +101,7 @@ def cmd_report() -> None:
         return
     rule_changes_today = [
         c for c in storage.load("rule_changes")
-        if datetime.fromisoformat(c["received_at"]).astimezone(IST).date().isoformat() == today_str
+        if parse_iso(c["received_at"]).astimezone(IST).date().isoformat() == today_str
     ]
     report.send_daily_report(rule_changes_today)
     storage.append("runs", {"at": datetime.now(IST).isoformat(), "kind": "report", "date": today_str})

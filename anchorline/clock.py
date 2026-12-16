@@ -66,3 +66,16 @@ def is_market_open(at: datetime | None = None) -> bool:
 
 def iso_now() -> str:
     return datetime.now(ZoneInfo("UTC")).isoformat()
+
+
+def parse_iso(value: str) -> datetime:
+    """Parse an ISO-8601 timestamp, including a trailing ``Z`` (UTC) suffix.
+
+    ``datetime.fromisoformat`` only accepts ``Z`` from Python 3.11 onward;
+    news/filing feeds commonly use it, so this normalizes it first rather
+    than requiring every caller to remember to, or crashing on older
+    interpreters / CI images pinned to an earlier Python.
+    """
+    if value.endswith("Z"):
+        value = value[:-1] + "+00:00"
+    return datetime.fromisoformat(value)
