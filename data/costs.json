@@ -4,5 +4,11 @@
     "llm_calls": 1018,
     "estimated_usd": 0.0,
     "infra_usd": 0.0
+  },
+  {
+    "date": "2026-12-17",
+    "llm_calls": 1,
+    "estimated_usd": 0.0,
+    "infra_usd": 0.0
   }
 ]

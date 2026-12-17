@@ -28,5 +28,55 @@
     "subject": "Correction: Higher Potential FDIC Pass-Through Coverage",
     "verified": false,
     "acted_on": false
+  },
+  {
+    "message_id": "<63-KPVFkSpSY_Qa-0WpRDA@geopod-ismtpd-101>",
+    "direction": "in",
+    "at": "2026-12-17T03:25:04.315222+00:00",
+    "from_address": "The Ken <info@the-ken.com>",
+    "to_address": "samkit_mehta@pg27.mesaschool.co",
+    "subject": "Is the KYC nuisance finally finding a fix?",
+    "verified": false,
+    "acted_on": false
+  },
+  {
+    "message_id": "<20261217020007.6dbf6b0e3238577e@cio49840.mail.hunter.io>",
+    "direction": "in",
+    "at": "2026-12-17T03:25:22.623032+00:00",
+    "from_address": "James from Hunter.io <james@mail.hunter.io>",
+    "to_address": "samkit_mehta@pg27.mesaschool.co",
+    "subject": "Only 4% of cold emails do this",
+    "verified": false,
+    "acted_on": false
+  },
+  {
+    "message_id": "<20261217023007.0adfb0ad1ed76069@cio125221.firecrawl.dev>",
+    "direction": "in",
+    "at": "2026-12-17T03:25:32.671137+00:00",
+    "from_address": "Alex Nucci <alex.nucci@firecrawl.dev>",
+    "to_address": "samkit_mehta@pg27.mesaschool.co",
+    "subject": "Today's price at Amazon, Best Buy and Walmart in one prompt",
+    "verified": false,
+    "acted_on": false
+  },
+  {
+    "message_id": "<samkitmehtallm/All-In-Capital/check-suites/CS_kwDOV57P-88AAAAfcNmAnA/1797474602@github.com>",
+    "direction": "in",
+    "at": "2026-12-17T03:25:39.836455+00:00",
+    "from_address": "\"samkitmehtallm\" <notifications@github.com>",
+    "to_address": "samkit_mehta@pg27.mesaschool.co",
+    "subject": "[samkitmehtallm/All-In-Capital] Run failed: Drain the application\r\n queue - main (c793790)",
+    "verified": false,
+    "acted_on": false
+  },
+  {
+    "message_id": "<b2ni5Bm_TKSjef9moiKrVQ@geopod-ismtpd-59>",
+    "direction": "in",
+    "at": "2026-12-17T03:25:44.099737+00:00",
+    "from_address": "The Ken <info@the-ken.com>",
+    "to_address": "samkit_mehta@pg27.mesaschool.co",
+    "subject": "GCCs were going to save techies. Turns out it was a fantasy",
+    "verified": false,
+    "acted_on": false
   }
 ]
