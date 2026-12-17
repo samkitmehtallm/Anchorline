@@ -78,5 +78,35 @@
     "subject": "GCCs were going to save techies. Turns out it was a fantasy",
     "verified": false,
     "acted_on": false
+  },
+  {
+    "message_id": "<6b237d2bcb206_2a2453c0107073@ip-172-16-10-153.us-west-2.compute.internal.mail>",
+    "direction": "in",
+    "at": "2026-12-17T10:14:48.835953+00:00",
+    "from_address": "PGP SLE via SignWell <signwelldocs@signwell.com>",
+    "to_address": "samkit_mehta@pg27.mesaschool.co",
+    "subject": "Reminder: Mesa | Student Code of Conduct & Shared Workspace\r\n Undertaking",
+    "verified": false,
+    "acted_on": false
+  },
+  {
+    "message_id": "<samkitmehtallm/All-In-Capital/check-suites/CS_kwDOV57P-88AAAAfeSROOg/1797497174@github.com>",
+    "direction": "in",
+    "at": "2026-12-17T10:14:49.101163+00:00",
+    "from_address": "\"samkitmehtallm\" <notifications@github.com>",
+    "to_address": "samkit_mehta@pg27.mesaschool.co",
+    "subject": "[samkitmehtallm/All-In-Capital] Run failed: Drain the application\r\n queue - main (c793790)",
+    "verified": false,
+    "acted_on": false
+  },
+  {
+    "message_id": "<6b23ac2ce38c0_2da393f403306470@ip-172-16-12-145.us-west-2.compute.internal.mail>",
+    "direction": "in",
+    "at": "2026-12-17T10:14:49.411262+00:00",
+    "from_address": "PGP SLE via SignWell <signwelldocs@signwell.com>",
+    "to_address": "samkit_mehta@pg27.mesaschool.co",
+    "subject": "Reminder: Mesa | Student Code of Conduct & Shared Workspace\r\n Undertaking",
+    "verified": false,
+    "acted_on": false
   }
 ]
