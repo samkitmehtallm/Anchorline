@@ -11207,5 +11207,82 @@
     "reason": "Rule-based fallback: no clear positive catalyst detected in headline. (LLM call failed or returned unusable output; conservative fallback used.)",
     "model": "rule_based",
     "decided_at": "2026-12-17T03:25:48.925292+00:00"
+  },
+  {
+    "news_id": "0767687104ea49cb",
+    "symbol": "META",
+    "action": "skip",
+    "conviction": 0.3,
+    "source_trust": 0.5,
+    "score": 0.37,
+    "reason": "Rule-based fallback: no clear positive catalyst detected in headline. (LLM call failed or returned unusable output; conservative fallback used.)",
+    "model": "rule_based",
+    "decided_at": "2026-12-17T16:37:40.332794+00:00"
+  },
+  {
+    "news_id": "b53f27dbfeba3ad7",
+    "symbol": "AMZN",
+    "action": "skip",
+    "conviction": 0.3,
+    "source_trust": 0.5,
+    "score": 0.37,
+    "reason": "Rule-based fallback: no clear positive catalyst detected in headline. (LLM call failed or returned unusable output; conservative fallback used.)",
+    "model": "rule_based",
+    "decided_at": "2026-12-17T16:37:40.453042+00:00"
+  },
+  {
+    "news_id": "c1e283d396a08979",
+    "symbol": "NVDA",
+    "action": "skip",
+    "conviction": 0.3,
+    "source_trust": 0.5,
+    "score": 0.37,
+    "reason": "Rule-based fallback: no clear positive catalyst detected in headline. (LLM call failed or returned unusable output; conservative fallback used.)",
+    "model": "rule_based",
+    "decided_at": "2026-12-17T16:37:40.567776+00:00"
+  },
+  {
+    "news_id": "edc03937bc9ed8a4",
+    "symbol": "MSFT",
+    "action": "buy",
+    "conviction": 0.55,
+    "source_trust": 0.5,
+    "score": 0.5325,
+    "reason": "Rule-based fallback: headline matches a known positive-catalyst pattern. (LLM call failed or returned unusable output; conservative fallback used.)",
+    "model": "rule_based",
+    "decided_at": "2026-12-17T16:37:40.712469+00:00"
+  },
+  {
+    "news_id": "d8a1dfcb71b4b82d",
+    "symbol": "AMD",
+    "action": "skip",
+    "conviction": 0.3,
+    "source_trust": 0.5,
+    "score": 0.37,
+    "reason": "Rule-based fallback: no clear positive catalyst detected in headline. (LLM call failed or returned unusable output; conservative fallback used.)",
+    "model": "rule_based",
+    "decided_at": "2026-12-17T16:37:40.810088+00:00"
+  },
+  {
+    "news_id": "3efe6b7efa90b280",
+    "symbol": "MACRO",
+    "action": "skip",
+    "conviction": 0.25,
+    "source_trust": 0.5,
+    "score": 0.3375,
+    "reason": "Rule-based fallback: event type 'macro' is not a single-stock catalyst. (LLM call failed or returned unusable output; conservative fallback used.)",
+    "model": "rule_based",
+    "decided_at": "2026-12-17T16:37:40.914494+00:00"
+  },
+  {
+    "news_id": "147b3b6ca17eeeb9",
+    "symbol": "MACRO",
+    "action": "skip",
+    "conviction": 0.25,
+    "source_trust": 0.5,
+    "score": 0.3375,
+    "reason": "Rule-based fallback: event type 'macro' is not a single-stock catalyst. (LLM call failed or returned unusable output; conservative fallback used.)",
+    "model": "rule_based",
+    "decided_at": "2026-12-17T16:37:41.019228+00:00"
   }
 ]
