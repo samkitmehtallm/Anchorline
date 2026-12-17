@@ -128,5 +128,15 @@
     "subject": "[samkitmehtallm/All-In-Capital] Run failed: Drain the application\r\n queue - main (c793790)",
     "verified": false,
     "acted_on": false
+  },
+  {
+    "message_id": "report-2026-12-17T18:25:04.139157+00:00",
+    "direction": "out",
+    "at": "2026-12-17T18:25:03.430651+00:00",
+    "from_address": "samkit_mehta@pg27.mesaschool.co",
+    "to_address": "squad_1@pg27.mesaschool.co",
+    "subject": "Anchorline pilot \u2014 2026-12-17 \u2014 1 opened / 0 closed",
+    "verified": null,
+    "acted_on": false
   }
 ]
