@@ -138,5 +138,25 @@
     "subject": "Anchorline pilot \u2014 2026-12-17 \u2014 1 opened / 0 closed",
     "verified": null,
     "acted_on": false
+  },
+  {
+    "message_id": "<9ca98771-66e8e1d5-1797531816-215477349737888-1022350@outbound.intercom.mail.alpaca.markets>",
+    "direction": "in",
+    "at": "2026-12-17T20:45:18.284934+00:00",
+    "from_address": "\"The Alpaca Team\" <app@mail.alpaca.markets>",
+    "to_address": "samkit_mehta@pg27.mesaschool.co",
+    "subject": "Live trading now available in Grok Build: trade from your Alpaca account using natural language",
+    "verified": false,
+    "acted_on": false
+  },
+  {
+    "message_id": "<samkitmehtallm/All-In-Capital/check-suites/CS_kwDOV57P-88AAAAfjems5A/1797537074@github.com>",
+    "direction": "in",
+    "at": "2026-12-17T20:45:18.487467+00:00",
+    "from_address": "\"samkitmehtallm\" <notifications@github.com>",
+    "to_address": "samkit_mehta@pg27.mesaschool.co",
+    "subject": "[samkitmehtallm/All-In-Capital] Run failed: Drain the application\r\n queue - main (c793790)",
+    "verified": false,
+    "acted_on": false
   }
 ]
