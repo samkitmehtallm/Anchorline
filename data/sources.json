@@ -1,1 +1,9 @@
-[]
+[
+  {
+    "source": "alpaca",
+    "event_type": "other",
+    "wins": 1.25,
+    "losses": 1.0,
+    "trust": 0.5556
+  }
+]

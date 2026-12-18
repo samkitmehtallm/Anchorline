@@ -168,5 +168,25 @@
     "subject": "[samkitmehtallm/All-In-Capital] Run failed: Drain the application\r\n queue - main (c793790)",
     "verified": false,
     "acted_on": false
+  },
+  {
+    "message_id": "<samkitmehtallm/All-In-Capital/check-suites/CS_kwDOV57P-88AAAAfmAvW0A/1797560209@github.com>",
+    "direction": "in",
+    "at": "2026-12-18T03:10:51.615100+00:00",
+    "from_address": "\"samkitmehtallm\" <notifications@github.com>",
+    "to_address": "samkit_mehta@pg27.mesaschool.co",
+    "subject": "[samkitmehtallm/All-In-Capital] Run failed: Drain the application\r\n queue - main (c793790)",
+    "verified": false,
+    "acted_on": false
+  },
+  {
+    "message_id": "<h4gZKti6Trq0MDX-D2neYQ@geopod-ismtpd-69>",
+    "direction": "in",
+    "at": "2026-12-18T03:10:51.847883+00:00",
+    "from_address": "The Ken <info@the-ken.com>",
+    "to_address": "samkit_mehta@pg27.mesaschool.co",
+    "subject": "Gym, Hyrox, rehab: the physio is the workoutjunkie\u2019s new best friend",
+    "verified": false,
+    "acted_on": false
   }
 ]
