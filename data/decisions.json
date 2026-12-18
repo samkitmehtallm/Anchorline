@@ -11460,5 +11460,16 @@
     "reason": "Rule-based fallback: no clear positive catalyst detected in headline. (LLM call failed or returned unusable output; conservative fallback used.)",
     "model": "rule_based",
     "decided_at": "2026-12-18T15:56:45.909612+00:00"
+  },
+  {
+    "news_id": "917efb8dd81b6ac1",
+    "symbol": "AMZN",
+    "action": "buy",
+    "conviction": 0.55,
+    "source_trust": 0.5556,
+    "score": 0.5519,
+    "reason": "Rule-based fallback: headline matches a known positive-catalyst pattern. (LLM call failed or returned unusable output; conservative fallback used.)",
+    "model": "rule_based",
+    "decided_at": "2026-12-18T20:16:47.445636+00:00"
   }
 ]

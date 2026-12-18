@@ -42,5 +42,27 @@
     "pnl": 105.5,
     "pnl_pct": 0.0184,
     "exit_reason": "pilot window closed \u2014 flattened"
+  },
+  {
+    "id": "bf14fe33",
+    "symbol": "AMZN",
+    "news_id": "917efb8dd81b6ac1",
+    "source": "alpaca",
+    "event_type": "other",
+    "headline": "Amazon Partners with Zipline for Drone Delivery",
+    "news_url": "https://www.retailtechinnovationhub.com/home/2026/12/18/zipline-gears-up-to-offer-drone-delivery-service-for-amazon-orders-in-america-during-2027",
+    "reason": "Rule-based fallback: headline matches a known positive-catalyst pattern. (LLM call failed or returned unusable output; conservative fallback used.)",
+    "entry_order_id": "75751935-7931-49a2-9597-83807045761f",
+    "exit_order_id": null,
+    "qty": 22.0,
+    "entry_price": 265.43,
+    "exit_price": null,
+    "entry_time": "2026-12-18T20:16:48.327825+00:00",
+    "exit_time": null,
+    "planned_exit_date": "2026-12-22",
+    "status": "open",
+    "pnl": null,
+    "pnl_pct": null,
+    "exit_reason": null
   }
 ]

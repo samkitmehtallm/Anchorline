@@ -238,5 +238,25 @@
     "subject": "Anchorline pilot \u2014 2026-12-18 \u2014 0 opened / 2 closed",
     "verified": null,
     "acted_on": false
+  },
+  {
+    "message_id": "<20261218170546.1901b5a182afc4d0@cio127276.supabase.com>",
+    "direction": "in",
+    "at": "2026-12-18T20:16:44.505433+00:00",
+    "from_address": "Supabase <welcome@supabase.com>",
+    "to_address": "samkit_mehta@pg27.mesaschool.co",
+    "subject": "Supa Update December 2026",
+    "verified": false,
+    "acted_on": false
+  },
+  {
+    "message_id": "<samkitmehtallm/All-In-Capital/check-suites/CS_kwDOV57P-88AAAAfsooiew/1797623108@github.com>",
+    "direction": "in",
+    "at": "2026-12-18T20:16:44.714339+00:00",
+    "from_address": "\"samkitmehtallm\" <notifications@github.com>",
+    "to_address": "samkit_mehta@pg27.mesaschool.co",
+    "subject": "[samkitmehtallm/All-In-Capital] Run failed: Drain the application\r\n queue - main (c793790)",
+    "verified": false,
+    "acted_on": false
   }
 ]
