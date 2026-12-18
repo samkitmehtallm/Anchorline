@@ -11471,5 +11471,16 @@
     "reason": "Rule-based fallback: headline matches a known positive-catalyst pattern. (LLM call failed or returned unusable output; conservative fallback used.)",
     "model": "rule_based",
     "decided_at": "2026-12-18T20:16:47.445636+00:00"
+  },
+  {
+    "news_id": "a66e70a20cb0f319",
+    "symbol": "TSLA",
+    "action": "skip",
+    "conviction": 0.3,
+    "source_trust": 0.5556,
+    "score": 0.3894,
+    "reason": "Rule-based fallback: no clear positive catalyst detected in headline. (LLM call failed or returned unusable output; conservative fallback used.)",
+    "model": "rule_based",
+    "decided_at": "2026-12-18T23:44:30.945485+00:00"
   }
 ]
