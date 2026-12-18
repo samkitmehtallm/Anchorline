@@ -188,5 +188,45 @@
     "subject": "Gym, Hyrox, rehab: the physio is the workoutjunkie\u2019s new best friend",
     "verified": false,
     "acted_on": false
+  },
+  {
+    "message_id": "<samkitmehtallm/Anchorline/check-suites/CS_kwDOWV9Jgc8AAAAfoWZaJw/1797586778@github.com>",
+    "direction": "in",
+    "at": "2026-12-18T15:56:44.012321+00:00",
+    "from_address": "\"samkitmehtallm\" <notifications@github.com>",
+    "to_address": "samkit_mehta@pg27.mesaschool.co",
+    "subject": "[samkitmehtallm/Anchorline] Run failed: pilot - correct-structure\r\n (d79f3cf)",
+    "verified": false,
+    "acted_on": false
+  },
+  {
+    "message_id": "<CAM5WtmZQXQkn5--wbFJ3tscsH8ZZK4tNNNGSD+FTWrk4yP3mSA@mail.gmail.com>",
+    "direction": "in",
+    "at": "2026-12-18T15:56:44.157020+00:00",
+    "from_address": "squad 1 <squad_1@pg27.mesaschool.co>",
+    "to_address": "samkit_mehta@pg27.mesaschool.co",
+    "subject": "Change to pilot conditions: 5% limit per stock",
+    "verified": false,
+    "acted_on": false
+  },
+  {
+    "message_id": "<samkitmehtallm/All-In-Capital/check-suites/CS_kwDOV57P-88AAAAfqlGKOA/1797606702@github.com>",
+    "direction": "in",
+    "at": "2026-12-18T15:56:44.378337+00:00",
+    "from_address": "\"samkitmehtallm\" <notifications@github.com>",
+    "to_address": "samkit_mehta@pg27.mesaschool.co",
+    "subject": "[samkitmehtallm/All-In-Capital] Run failed: Drain the application\r\n queue - main (c793790)",
+    "verified": false,
+    "acted_on": false
+  },
+  {
+    "message_id": "<20261218155200.6ac28ddb4b52c5d7@cio121019.openrouter.ai>",
+    "direction": "in",
+    "at": "2026-12-18T15:56:44.541869+00:00",
+    "from_address": "OpenRouter Team <welcome@openrouter.ai>",
+    "to_address": "samkit_mehta@pg27.mesaschool.co",
+    "subject": "typesafe/jev-router: per-request model routing, no extra cost",
+    "verified": false,
+    "acted_on": false
   }
 ]

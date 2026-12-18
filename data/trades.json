@@ -31,16 +31,16 @@
     "news_url": "https://www.globenewswire.com/news-release/2026/12/17/3423431/0/en/from-voice-to-motion-bosch-and-microsoft-expand-collaboration-to-bring-ai-deeper-into-the-vehicle.html",
     "reason": "Rule-based fallback: headline matches a known positive-catalyst pattern. (LLM call failed or returned unusable output; conservative fallback used.)",
     "entry_order_id": "592cdf10-ad45-414f-aecd-fb8f4b1b9530",
-    "exit_order_id": null,
+    "exit_order_id": "cd6b14a6-a489-47d9-aa76-955e25908385",
     "qty": 13.0,
     "entry_price": 441.0,
-    "exit_price": null,
+    "exit_price": 449.115,
     "entry_time": "2026-12-17T16:37:41.369962+00:00",
-    "exit_time": null,
+    "exit_time": "2026-12-18T10:56:46.169154-05:00",
     "planned_exit_date": "2026-12-21",
-    "status": "open",
-    "pnl": null,
-    "pnl_pct": null,
-    "exit_reason": null
+    "status": "closed",
+    "pnl": 105.5,
+    "pnl_pct": 0.0184,
+    "exit_reason": "pilot window closed \u2014 flattened"
   }
 ]

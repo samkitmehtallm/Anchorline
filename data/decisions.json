@@ -11416,5 +11416,49 @@
     "reason": "Rule-based fallback: no clear positive catalyst detected in headline. (LLM call failed or returned unusable output; conservative fallback used.)",
     "model": "rule_based",
     "decided_at": "2026-12-18T03:10:54.760013+00:00"
+  },
+  {
+    "news_id": "88e056c859e6a112",
+    "symbol": "TSLA",
+    "action": "skip",
+    "conviction": 0.3,
+    "source_trust": 0.5556,
+    "score": 0.3894,
+    "reason": "Rule-based fallback: no clear positive catalyst detected in headline. (LLM call failed or returned unusable output; conservative fallback used.)",
+    "model": "rule_based",
+    "decided_at": "2026-12-18T15:56:45.648474+00:00"
+  },
+  {
+    "news_id": "de6f248f8ba7c2b4",
+    "symbol": "TSLA",
+    "action": "skip",
+    "conviction": 0.3,
+    "source_trust": 0.5,
+    "score": 0.37,
+    "reason": "Rule-based fallback: no clear positive catalyst detected in headline. (LLM call failed or returned unusable output; conservative fallback used.)",
+    "model": "rule_based",
+    "decided_at": "2026-12-18T15:56:45.739775+00:00"
+  },
+  {
+    "news_id": "6e0af71506df90d1",
+    "symbol": "NVDA",
+    "action": "skip",
+    "conviction": 0.3,
+    "source_trust": 0.5556,
+    "score": 0.3894,
+    "reason": "Rule-based fallback: no clear positive catalyst detected in headline. (LLM call failed or returned unusable output; conservative fallback used.)",
+    "model": "rule_based",
+    "decided_at": "2026-12-18T15:56:45.822135+00:00"
+  },
+  {
+    "news_id": "f2e3c35b68c0ada3",
+    "symbol": "AAPL",
+    "action": "skip",
+    "conviction": 0.3,
+    "source_trust": 0.5556,
+    "score": 0.3894,
+    "reason": "Rule-based fallback: no clear positive catalyst detected in headline. (LLM call failed or returned unusable output; conservative fallback used.)",
+    "model": "rule_based",
+    "decided_at": "2026-12-18T15:56:45.909612+00:00"
   }
 ]
