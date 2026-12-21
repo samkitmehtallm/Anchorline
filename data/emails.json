@@ -288,5 +288,65 @@
     "subject": "Anchorline pilot \u2014 2026-12-20 \u2014 no trades",
     "verified": null,
     "acted_on": false
+  },
+  {
+    "message_id": "<samkitmehtallm/Anchorline/check-suites/CS_kwDOWV9Jgc8AAAAf7elxOg/1797839393@github.com>",
+    "direction": "in",
+    "at": "2026-12-21T17:16:14.300374+00:00",
+    "from_address": "\"samkitmehtallm\" <notifications@github.com>",
+    "to_address": "samkit_mehta@pg27.mesaschool.co",
+    "subject": "[samkitmehtallm/Anchorline] Run failed: pilot - correct-structure\r\n (a2123e1)",
+    "verified": false,
+    "acted_on": false
+  },
+  {
+    "message_id": "<autogen-java-502d3c9b-b3bd-4a30-b5d5-f963e1aff836@google.com>",
+    "direction": "in",
+    "at": "2026-12-21T17:16:14.584358+00:00",
+    "from_address": "learning@pg27.mesaschool.co",
+    "to_address": "samkit_mehta@pg27.mesaschool.co",
+    "subject": "Data 102 | Term 2 | End Term Exam: your submitted copy (PDF)",
+    "verified": false,
+    "acted_on": false
+  },
+  {
+    "message_id": "<6b28f232fb57_2dc25544052369fc@ip-172-16-12-149.us-west-2.compute.internal.mail>",
+    "direction": "in",
+    "at": "2026-12-21T17:16:14.732952+00:00",
+    "from_address": "PGP SLE via SignWell <signwelldocs@signwell.com>",
+    "to_address": "samkit_mehta@pg27.mesaschool.co",
+    "subject": "Reminder: Mesa | Student Code of Conduct & Shared Workspace\r\n Undertaking",
+    "verified": false,
+    "acted_on": false
+  },
+  {
+    "message_id": "<6b28f38bb59e1_2c1409c785332b2@ip-172-16-14-11.us-west-2.compute.internal.mail>",
+    "direction": "in",
+    "at": "2026-12-21T17:16:14.878314+00:00",
+    "from_address": "PGP SLE via SignWell <signwelldocs@signwell.com>",
+    "to_address": "samkit_mehta@pg27.mesaschool.co",
+    "subject": "Reminder: Mesa | Student Code of Conduct & Shared Workspace\r\n Undertaking",
+    "verified": false,
+    "acted_on": false
+  },
+  {
+    "message_id": "<6b28f39e33d8a_2fcb7a168703686c@ip-172-16-10-88.us-west-2.compute.internal.mail>",
+    "direction": "in",
+    "at": "2026-12-21T17:16:15.023515+00:00",
+    "from_address": "PGP SLE via SignWell <signwelldocs@signwell.com>",
+    "to_address": "samkit_mehta@pg27.mesaschool.co",
+    "subject": "Reminder: Mesa | Student Code of Conduct & Shared Workspace\r\n Undertaking",
+    "verified": false,
+    "acted_on": false
+  },
+  {
+    "message_id": "<samkitmehtallm/All-In-Capital/check-suites/CS_kwDOV57P-88AAAAf_G5J1w/1797870505@github.com>",
+    "direction": "in",
+    "at": "2026-12-21T17:16:15.231027+00:00",
+    "from_address": "\"samkitmehtallm\" <notifications@github.com>",
+    "to_address": "samkit_mehta@pg27.mesaschool.co",
+    "subject": "[samkitmehtallm/All-In-Capital] Run failed: Drain the application\r\n queue - main (c793790)",
+    "verified": false,
+    "acted_on": false
   }
 ]
