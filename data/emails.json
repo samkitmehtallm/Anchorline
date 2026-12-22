@@ -408,5 +408,35 @@
     "subject": "[samkitmehtallm/All-In-Capital] Run failed: Drain the application\r\n queue - main (c793790)",
     "verified": false,
     "acted_on": false
+  },
+  {
+    "message_id": "<3507b7bb-7354-4d34-a385-0845464949b7@mtasv.net>",
+    "direction": "in",
+    "at": "2026-12-22T18:07:02.737674+00:00",
+    "from_address": "ant.wilson@supabase.com",
+    "to_address": "samkit_mehta@pg27.mesaschool.co",
+    "subject": "Your Supabase Project all-in-capital is going to be paused.",
+    "verified": false,
+    "acted_on": false
+  },
+  {
+    "message_id": "<9GO0EmbkRe2Q74jNG155Yw@geopod-ismtpd-83>",
+    "direction": "in",
+    "at": "2026-12-22T18:07:03.016339+00:00",
+    "from_address": "ChatGPT <noreply@email.openai.com>",
+    "to_address": "samkit_mehta@pg27.mesaschool.co",
+    "subject": "Tailor your application to the job",
+    "verified": false,
+    "acted_on": false
+  },
+  {
+    "message_id": "<samkitmehtallm/All-In-Capital/check-suites/CS_kwDOV57P-88AAAAgKbM22Q/1797961874@github.com>",
+    "direction": "in",
+    "at": "2026-12-22T18:07:03.286947+00:00",
+    "from_address": "\"samkitmehtallm\" <notifications@github.com>",
+    "to_address": "samkit_mehta@pg27.mesaschool.co",
+    "subject": "[samkitmehtallm/All-In-Capital] Run failed: Drain the application\r\n queue - main (c793790)",
+    "verified": false,
+    "acted_on": false
   }
 ]
