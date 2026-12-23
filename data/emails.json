@@ -528,5 +528,35 @@
     "subject": "[samkitmehtallm/All-In-Capital] Run failed: Drain the application\r\n queue - main (c793790)",
     "verified": false,
     "acted_on": false
+  },
+  {
+    "message_id": "<20261223100009.4bfb9dc21bd7b045@cio139555.bolna.ai>",
+    "direction": "in",
+    "at": "2026-12-23T16:54:09.015360+00:00",
+    "from_address": "Sonam from Bolna <hello@bolna.ai>",
+    "to_address": "samkit_mehta@pg27.mesaschool.co",
+    "subject": "Your agent is ready to call your audience.",
+    "verified": false,
+    "acted_on": false
+  },
+  {
+    "message_id": "<dfe46cb3-21e4-4a8e-b66f-f536ea380092@mtasv.net>",
+    "direction": "in",
+    "at": "2026-12-23T16:54:09.398015+00:00",
+    "from_address": "ant.wilson@supabase.com",
+    "to_address": "samkit_mehta@pg27.mesaschool.co",
+    "subject": "Your Supabase Project all-in-capital has been paused.",
+    "verified": false,
+    "acted_on": false
+  },
+  {
+    "message_id": "<samkitmehtallm/All-In-Capital/check-suites/CS_kwDOV57P-88AAAAgU22F1Q/1798043946@github.com>",
+    "direction": "in",
+    "at": "2026-12-23T16:54:09.709206+00:00",
+    "from_address": "\"samkitmehtallm\" <notifications@github.com>",
+    "to_address": "samkit_mehta@pg27.mesaschool.co",
+    "subject": "[samkitmehtallm/All-In-Capital] Run failed: Drain the application\r\n queue - main (c793790)",
+    "verified": false,
+    "acted_on": false
   }
 ]
