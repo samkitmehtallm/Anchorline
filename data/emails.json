@@ -498,5 +498,35 @@
     "subject": "[samkitmehtallm/All-In-Capital] Run failed: Drain the application\r\n queue - main (c793790)",
     "verified": false,
     "acted_on": false
+  },
+  {
+    "message_id": "<20261223060009.b06e36a5db5e099b@cio139555.bolna.ai>",
+    "direction": "in",
+    "at": "2026-12-23T09:49:14.627818+00:00",
+    "from_address": "Sonam from Bolna <hello@bolna.ai>",
+    "to_address": "samkit_mehta@pg27.mesaschool.co",
+    "subject": "Welcome to Bolna!",
+    "verified": false,
+    "acted_on": false
+  },
+  {
+    "message_id": "<20261223080009.e8d737ec9198995c@cio139555.bolna.ai>",
+    "direction": "in",
+    "at": "2026-12-23T09:49:15.006654+00:00",
+    "from_address": "Sonam from Bolna <hello@bolna.ai>",
+    "to_address": "samkit_mehta@pg27.mesaschool.co",
+    "subject": "Your agent is live and ready for calls.",
+    "verified": false,
+    "acted_on": false
+  },
+  {
+    "message_id": "<samkitmehtallm/All-In-Capital/check-suites/CS_kwDOV57P-88AAAAgRMHXYQ/1798017226@github.com>",
+    "direction": "in",
+    "at": "2026-12-23T09:49:15.361829+00:00",
+    "from_address": "\"samkitmehtallm\" <notifications@github.com>",
+    "to_address": "samkit_mehta@pg27.mesaschool.co",
+    "subject": "[samkitmehtallm/All-In-Capital] Run failed: Drain the application\r\n queue - main (c793790)",
+    "verified": false,
+    "acted_on": false
   }
 ]
