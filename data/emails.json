@@ -458,5 +458,45 @@
     "subject": "[samkitmehtallm/All-In-Capital] Run failed: Drain the application\r\n queue - main (c793790)",
     "verified": false,
     "acted_on": false
+  },
+  {
+    "message_id": "<yLCrpeVHR4CJRlMcglB16A@geopod-ismtpd-2>",
+    "direction": "in",
+    "at": "2026-12-23T03:03:59.134621+00:00",
+    "from_address": "The Ken <info@the-ken.com>",
+    "to_address": "samkit_mehta@pg27.mesaschool.co",
+    "subject": "From Tata and ITC acquisitions toIndigo\u2019s relentless campaigns\u2026",
+    "verified": false,
+    "acted_on": false
+  },
+  {
+    "message_id": "<20261223023003.e7e834643b6d20df@cio125221.firecrawl.dev>",
+    "direction": "in",
+    "at": "2026-12-23T03:03:59.531392+00:00",
+    "from_address": "Alex Nucci <alex.nucci@firecrawl.dev>",
+    "to_address": "samkit_mehta@pg27.mesaschool.co",
+    "subject": "Research papers and SEC filings, without the digging",
+    "verified": false,
+    "acted_on": false
+  },
+  {
+    "message_id": "<ePZUIwCrTn6zoIjTjAnNAg@geopod-ismtpd-45>",
+    "direction": "in",
+    "at": "2026-12-23T03:04:00.034583+00:00",
+    "from_address": "The Ken <info@the-ken.com>",
+    "to_address": "samkit_mehta@pg27.mesaschool.co",
+    "subject": "How much will AI shrink Indian IT?",
+    "verified": false,
+    "acted_on": false
+  },
+  {
+    "message_id": "<samkitmehtallm/All-In-Capital/check-suites/CS_kwDOV57P-88AAAAgOokiXQ/1797994222@github.com>",
+    "direction": "in",
+    "at": "2026-12-23T03:04:00.483276+00:00",
+    "from_address": "\"samkitmehtallm\" <notifications@github.com>",
+    "to_address": "samkit_mehta@pg27.mesaschool.co",
+    "subject": "[samkitmehtallm/All-In-Capital] Run failed: Drain the application\r\n queue - main (c793790)",
+    "verified": false,
+    "acted_on": false
   }
 ]
