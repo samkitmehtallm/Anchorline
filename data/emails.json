@@ -598,5 +598,45 @@
     "subject": "[samkitmehtallm/All-In-Capital] Run failed: Drain the application\r\n queue - main (c793790)",
     "verified": false,
     "acted_on": false
+  },
+  {
+    "message_id": "<20261224020013.5db0591afdaf68b9@cio49840.mail.hunter.io>",
+    "direction": "in",
+    "at": "2026-12-24T08:14:40.872476+00:00",
+    "from_address": "James from Hunter.io <james@mail.hunter.io>",
+    "to_address": "samkit_mehta@pg27.mesaschool.co",
+    "subject": "Email writing 101",
+    "verified": false,
+    "acted_on": false
+  },
+  {
+    "message_id": "<EqshiN-FSLqgYho8viwKIA@geopod-ismtpd-48>",
+    "direction": "in",
+    "at": "2026-12-24T08:14:41.513208+00:00",
+    "from_address": "The Ken <info@the-ken.com>",
+    "to_address": "samkit_mehta@pg27.mesaschool.co",
+    "subject": "Who will hire the Class of 2027?",
+    "verified": false,
+    "acted_on": false
+  },
+  {
+    "message_id": "<autogen-java-63b4193b-f885-4b68-bf92-6733423f621d@google.com>",
+    "direction": "in",
+    "at": "2026-12-24T08:14:41.978502+00:00",
+    "from_address": "Program Team <learning@pg27.mesaschool.co>",
+    "to_address": "samkit_mehta@pg27.mesaschool.co",
+    "subject": "Term 2: action needed, attendance below 50%",
+    "verified": false,
+    "acted_on": false
+  },
+  {
+    "message_id": "<samkitmehtallm/All-In-Capital/check-suites/CS_kwDOV57P-88AAAAgbSYtIQ/1798098963@github.com>",
+    "direction": "in",
+    "at": "2026-12-24T08:14:42.345858+00:00",
+    "from_address": "\"samkitmehtallm\" <notifications@github.com>",
+    "to_address": "samkit_mehta@pg27.mesaschool.co",
+    "subject": "[samkitmehtallm/All-In-Capital] Run failed: Drain the application\r\n queue - main (c793790)",
+    "verified": false,
+    "acted_on": false
   }
 ]
