@@ -658,5 +658,25 @@
     "subject": "Anchorline pilot \u2014 2026-12-25 \u2014 no trades",
     "verified": null,
     "acted_on": false
+  },
+  {
+    "message_id": "<-lPcx4euSeqKtSBlHFSlQg@geopod-ismtpd-13>",
+    "direction": "in",
+    "at": "2026-12-24T20:53:22.279518+00:00",
+    "from_address": "ChatGPT <noreply@email.openai.com>",
+    "to_address": "samkit_mehta@pg27.mesaschool.co",
+    "subject": "Join Harshit Sinha on ChatGPT",
+    "verified": false,
+    "acted_on": false
+  },
+  {
+    "message_id": "<samkitmehtallm/All-In-Capital/check-suites/CS_kwDOV57P-88AAAAggc9J6A/1798145043@github.com>",
+    "direction": "in",
+    "at": "2026-12-24T20:53:22.476757+00:00",
+    "from_address": "\"samkitmehtallm\" <notifications@github.com>",
+    "to_address": "samkit_mehta@pg27.mesaschool.co",
+    "subject": "[samkitmehtallm/All-In-Capital] Run failed: Drain the application\r\n queue - main (c793790)",
+    "verified": false,
+    "acted_on": false
   }
 ]
