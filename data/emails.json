@@ -718,5 +718,25 @@
     "subject": "Anchorline pilot \u2014 2026-12-26 \u2014 no trades",
     "verified": null,
     "acted_on": false
+  },
+  {
+    "message_id": "<20261225155202.5220edb83daf7d22@cio121019.openrouter.ai>",
+    "direction": "in",
+    "at": "2026-12-25T20:24:26.583398+00:00",
+    "from_address": "OpenRouter Team <welcome@openrouter.ai>",
+    "to_address": "samkit_mehta@pg27.mesaschool.co",
+    "subject": "Last one: where to look when you get stuck",
+    "verified": false,
+    "acted_on": false
+  },
+  {
+    "message_id": "<samkitmehtallm/All-In-Capital/check-suites/CS_kwDOV57P-88AAAAgn-byrQ/1798229495@github.com>",
+    "direction": "in",
+    "at": "2026-12-25T20:24:26.765432+00:00",
+    "from_address": "\"samkitmehtallm\" <notifications@github.com>",
+    "to_address": "samkit_mehta@pg27.mesaschool.co",
+    "subject": "[samkitmehtallm/All-In-Capital] Run failed: Drain the application\r\n queue - main (c793790)",
+    "verified": false,
+    "acted_on": false
   }
 ]
