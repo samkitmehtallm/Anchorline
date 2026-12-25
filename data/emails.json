@@ -698,5 +698,15 @@
     "subject": "[samkitmehtallm/All-In-Capital] Run failed: Drain the application\r\n queue - main (c793790)",
     "verified": false,
     "acted_on": false
+  },
+  {
+    "message_id": "<samkitmehtallm/All-In-Capital/check-suites/CS_kwDOV57P-88AAAAgmRnuEQ/1798209760@github.com>",
+    "direction": "in",
+    "at": "2026-12-25T14:57:56.755982+00:00",
+    "from_address": "\"samkitmehtallm\" <notifications@github.com>",
+    "to_address": "samkit_mehta@pg27.mesaschool.co",
+    "subject": "[samkitmehtallm/All-In-Capital] Run failed: Drain the application\r\n queue - main (c793790)",
+    "verified": false,
+    "acted_on": false
   }
 ]
