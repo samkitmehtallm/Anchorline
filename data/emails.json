@@ -838,5 +838,25 @@
     "subject": "[samkitmehtallm/All-In-Capital] Run failed: Drain the application\r\n queue - main (c793790)",
     "verified": false,
     "acted_on": false
+  },
+  {
+    "message_id": "<20261227100008.137f494e8cb78b15@cio139555.bolna.ai>",
+    "direction": "in",
+    "at": "2026-12-27T14:44:20.190030+00:00",
+    "from_address": "Sonam from Bolna <sonam@bolna.ai>",
+    "to_address": "samkit_mehta@pg27.mesaschool.co",
+    "subject": "You're close to your first campaign. Let's make sure it lands well.",
+    "verified": false,
+    "acted_on": false
+  },
+  {
+    "message_id": "<samkitmehtallm/All-In-Capital/check-suites/CS_kwDOV57P-88AAAAgzMZGKQ/1798372690@github.com>",
+    "direction": "in",
+    "at": "2026-12-27T14:44:20.397402+00:00",
+    "from_address": "\"samkitmehtallm\" <notifications@github.com>",
+    "to_address": "samkit_mehta@pg27.mesaschool.co",
+    "subject": "[samkitmehtallm/All-In-Capital] Run failed: Drain the application\r\n queue - main (c793790)",
+    "verified": false,
+    "acted_on": false
   }
 ]
