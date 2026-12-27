@@ -808,5 +808,35 @@
     "subject": "[samkitmehtallm/All-In-Capital] Run failed: Drain the application\r\n queue - main (c793790)",
     "verified": false,
     "acted_on": false
+  },
+  {
+    "message_id": "<TKu-PhQgREKtJR8LLNVUfg@geopod-ismtpd-116>",
+    "direction": "in",
+    "at": "2026-12-27T07:28:41.532620+00:00",
+    "from_address": "The Ken <info@the-ken.com>",
+    "to_address": "samkit_mehta@pg27.mesaschool.co",
+    "subject": "AI, SIPs, and the Class of 2027: experts on what to expect",
+    "verified": false,
+    "acted_on": false
+  },
+  {
+    "message_id": "<VvV6vjO8Rk20-ThOtSWchA@geopod-ismtpd-99>",
+    "direction": "in",
+    "at": "2026-12-27T07:28:41.741447+00:00",
+    "from_address": "The Ken <info@the-ken.com>",
+    "to_address": "samkit_mehta@pg27.mesaschool.co",
+    "subject": "First Principles: Thinking for ourselves, with company",
+    "verified": false,
+    "acted_on": false
+  },
+  {
+    "message_id": "<samkitmehtallm/All-In-Capital/check-suites/CS_kwDOV57P-88AAAAgxbHMFA/1798349339@github.com>",
+    "direction": "in",
+    "at": "2026-12-27T07:28:41.959756+00:00",
+    "from_address": "\"samkitmehtallm\" <notifications@github.com>",
+    "to_address": "samkit_mehta@pg27.mesaschool.co",
+    "subject": "[samkitmehtallm/All-In-Capital] Run failed: Drain the application\r\n queue - main (c793790)",
+    "verified": false,
+    "acted_on": false
   }
 ]
