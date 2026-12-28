@@ -888,5 +888,25 @@
     "subject": "[samkitmehtallm/All-In-Capital] Run failed: Drain the application\r\n queue - main (c793790)",
     "verified": false,
     "acted_on": false
+  },
+  {
+    "message_id": "<VzEToCeRTpWAiWln7FkSWg@geopod-ismtpd-103>",
+    "direction": "in",
+    "at": "2026-12-28T02:31:42.287851+00:00",
+    "from_address": "The Ken <info@the-ken.com>",
+    "to_address": "samkit_mehta@pg27.mesaschool.co",
+    "subject": "Make India competitive again, but not just with robotics, AI, or UPI\r\n for agriculture",
+    "verified": false,
+    "acted_on": false
+  },
+  {
+    "message_id": "<samkitmehtallm/All-In-Capital/check-suites/CS_kwDOV57P-88AAAAg3WQ2Xg/1798421993@github.com>",
+    "direction": "in",
+    "at": "2026-12-28T02:31:42.803746+00:00",
+    "from_address": "\"samkitmehtallm\" <notifications@github.com>",
+    "to_address": "samkit_mehta@pg27.mesaschool.co",
+    "subject": "[samkitmehtallm/All-In-Capital] Run failed: Drain the application\r\n queue - main (c793790)",
+    "verified": false,
+    "acted_on": false
   }
 ]
