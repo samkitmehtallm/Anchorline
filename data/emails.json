@@ -908,5 +908,45 @@
     "subject": "[samkitmehtallm/All-In-Capital] Run failed: Drain the application\r\n queue - main (c793790)",
     "verified": false,
     "acted_on": false
+  },
+  {
+    "message_id": "<20261228023700.0060de4a9ab6ba2e@cio127276.supabase.com>",
+    "direction": "in",
+    "at": "2026-12-28T10:16:53.211708+00:00",
+    "from_address": "Supabase <noreply@supabase.com>",
+    "to_address": "samkit_mehta@pg27.mesaschool.co",
+    "subject": "Redeem $75 in Supabase credits for samkitmehtallm's Org, redeem by Dec 31,\r\n 2026",
+    "verified": false,
+    "acted_on": false
+  },
+  {
+    "message_id": "<B2GIlrjQRTO0CDkoAdHeYA@geopod-ismtpd-108>",
+    "direction": "in",
+    "at": "2026-12-28T10:16:53.361157+00:00",
+    "from_address": "The Ken <info@the-ken.com>",
+    "to_address": "samkit_mehta@pg27.mesaschool.co",
+    "subject": "Is 2027 the year renewables will finally count?",
+    "verified": false,
+    "acted_on": false
+  },
+  {
+    "message_id": "<autogen-java-ac61f4c5-85da-46bb-8a5f-df8f8dd17081@google.com>",
+    "direction": "in",
+    "at": "2026-12-28T10:16:53.500426+00:00",
+    "from_address": "Mesa Hackathons <learning@mesaschool.co>",
+    "to_address": "samkit_mehta@pg27.mesaschool.co",
+    "subject": "AI hackathons this week: 17 open, 1 new",
+    "verified": false,
+    "acted_on": false
+  },
+  {
+    "message_id": "<samkitmehtallm/All-In-Capital/check-suites/CS_kwDOV57P-88AAAAg5pJgUg/1798447870@github.com>",
+    "direction": "in",
+    "at": "2026-12-28T10:16:53.693193+00:00",
+    "from_address": "\"samkitmehtallm\" <notifications@github.com>",
+    "to_address": "samkit_mehta@pg27.mesaschool.co",
+    "subject": "[samkitmehtallm/All-In-Capital] Run failed: Drain the application\r\n queue - main (c793790)",
+    "verified": false,
+    "acted_on": false
   }
 ]
