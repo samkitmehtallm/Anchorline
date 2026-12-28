@@ -948,5 +948,55 @@
     "subject": "[samkitmehtallm/All-In-Capital] Run failed: Drain the application\r\n queue - main (c793790)",
     "verified": false,
     "acted_on": false
+  },
+  {
+    "message_id": "<20261228121353.0a32e8a565e7493b@cio139555.bolna.ai>",
+    "direction": "in",
+    "at": "2026-12-28T20:51:49.836188+00:00",
+    "from_address": "Shreya from Bolna <hello@bolna.ai>",
+    "to_address": "samkit_mehta@pg27.mesaschool.co",
+    "subject": "Action needed: Update your agents before 31 December 2026",
+    "verified": false,
+    "acted_on": false
+  },
+  {
+    "message_id": "<CAPYsJgGxzFM4G4KWd1yR9eQiwp_xFS4TS70ZBv6KDVHZ9LFWgg@mail.gmail.com>",
+    "direction": "in",
+    "at": "2026-12-28T20:51:50.068613+00:00",
+    "from_address": "Learning Mesa <learning@pg27.mesaschool.co>",
+    "to_address": "samkit_mehta@pg27.mesaschool.co",
+    "subject": "Welcome to Term 3!",
+    "verified": false,
+    "acted_on": false
+  },
+  {
+    "message_id": "<HRrgOSejROqh7aaIProrVQ@geopod-ismtpd-canary-0>",
+    "direction": "in",
+    "at": "2026-12-28T20:51:50.489912+00:00",
+    "from_address": "ChatGPT <noreply@email.openai.com>",
+    "to_address": "samkit_mehta@pg27.mesaschool.co",
+    "subject": "Build a plan for the career you want",
+    "verified": false,
+    "acted_on": false
+  },
+  {
+    "message_id": "<c9f64828-36d9044b-1798485789-215477495176042-1022350@outbound.intercom.mail.alpaca.markets>",
+    "direction": "in",
+    "at": "2026-12-28T20:51:50.930336+00:00",
+    "from_address": "\"The Alpaca Team\" <app@mail.alpaca.markets>",
+    "to_address": "samkit_mehta@pg27.mesaschool.co",
+    "subject": "User Story: Turn News Headlines into Paper Trades with an LLM and F#",
+    "verified": false,
+    "acted_on": false
+  },
+  {
+    "message_id": "<samkitmehtallm/All-In-Capital/check-suites/CS_kwDOV57P-88AAAAg-IidsQ/1798486158@github.com>",
+    "direction": "in",
+    "at": "2026-12-28T20:51:51.232387+00:00",
+    "from_address": "\"samkitmehtallm\" <notifications@github.com>",
+    "to_address": "samkit_mehta@pg27.mesaschool.co",
+    "subject": "[samkitmehtallm/All-In-Capital] Run failed: Drain the application\r\n queue - main (c793790)",
+    "verified": false,
+    "acted_on": false
   }
 ]
