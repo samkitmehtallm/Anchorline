@@ -1008,5 +1008,35 @@
     "subject": "Anchorline pilot \u2014 2026-12-29 \u2014 no trades",
     "verified": null,
     "acted_on": false
+  },
+  {
+    "message_id": "<-61Q9HiETqulnxzbljVAEg@geopod-ismtpd-111>",
+    "direction": "in",
+    "at": "2026-12-29T03:18:49.430442+00:00",
+    "from_address": "The Ken <info@the-ken.com>",
+    "to_address": "samkit_mehta@pg27.mesaschool.co",
+    "subject": "From Ajio\u2019s course correction toWimbledon\u2019s kulfi hunt: some trade tricks that made the year",
+    "verified": false,
+    "acted_on": false
+  },
+  {
+    "message_id": "<samkitmehtallm/All-In-Capital/check-suites/CS_kwDOV57P-88AAAAhAz_rmg/1798511644@github.com>",
+    "direction": "in",
+    "at": "2026-12-29T03:18:49.639442+00:00",
+    "from_address": "\"samkitmehtallm\" <notifications@github.com>",
+    "to_address": "samkit_mehta@pg27.mesaschool.co",
+    "subject": "[samkitmehtallm/All-In-Capital] Run failed: Drain the application\r\n queue - main (c793790)",
+    "verified": false,
+    "acted_on": false
+  },
+  {
+    "message_id": "<R34Tt8VMTtqCc75BMibQrA@geopod-ismtpd-56>",
+    "direction": "in",
+    "at": "2026-12-29T03:18:49.821421+00:00",
+    "from_address": "The Ken <info@the-ken.com>",
+    "to_address": "samkit_mehta@pg27.mesaschool.co",
+    "subject": "Can Indian healthcare get cheaper?",
+    "verified": false,
+    "acted_on": false
   }
 ]
