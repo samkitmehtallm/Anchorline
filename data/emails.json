@@ -1078,5 +1078,35 @@
     "subject": "[samkitmehtallm/All-In-Capital] Run failed: Drain the application\r\n queue - main (c793790)",
     "verified": false,
     "acted_on": false
+  },
+  {
+    "message_id": "<0PngfzbWSbS-9qHrMgwrIg@geopod-ismtpd-17>",
+    "direction": "in",
+    "at": "2026-12-30T06:00:56.593407+00:00",
+    "from_address": "The Ken <info@the-ken.com>",
+    "to_address": "samkit_mehta@pg27.mesaschool.co",
+    "subject": "Can electric motorcycles do what e-scooters did?",
+    "verified": false,
+    "acted_on": false
+  },
+  {
+    "message_id": "<samkitmehtallm/All-In-Capital/check-suites/CS_kwDOV57P-88AAAAhKfj0GQ/1798599983@github.com>",
+    "direction": "in",
+    "at": "2026-12-30T06:00:57.170062+00:00",
+    "from_address": "\"samkitmehtallm\" <notifications@github.com>",
+    "to_address": "samkit_mehta@pg27.mesaschool.co",
+    "subject": "[samkitmehtallm/All-In-Capital] Run failed: Drain the application\r\n queue - main (c793790)",
+    "verified": false,
+    "acted_on": false
+  },
+  {
+    "message_id": "<calendar-9a6bb323-ad8a-4fd8-a312-85c107665c68@google.com>",
+    "direction": "in",
+    "at": "2026-12-30T06:00:57.478848+00:00",
+    "from_address": "Career Prep <careerprep@mesaschool.co>",
+    "to_address": "samkit_mehta@pg27.mesaschool.co",
+    "subject": "Invitation: Startup Call <> Shop OS 2 @ Sat Jan 2, 2027 6pm - 6:30pm\r\n (GMT+5:30) (samkit_mehta@pg27.mesaschool.co)",
+    "verified": false,
+    "acted_on": false
   }
 ]
