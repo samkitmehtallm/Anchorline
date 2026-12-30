@@ -1128,5 +1128,35 @@
     "subject": "Anchorline pilot \u2014 2026-12-31 \u2014 no trades",
     "verified": null,
     "acted_on": false
+  },
+  {
+    "message_id": "<vJx78_B5TJW9DSuTAASQmA@geopod-ismtpd-15>",
+    "direction": "in",
+    "at": "2026-12-30T20:40:57.774918+00:00",
+    "from_address": "ChatGPT <noreply@email.openai.com>",
+    "to_address": "samkit_mehta@pg27.mesaschool.co",
+    "subject": "Start the year with one goal",
+    "verified": false,
+    "acted_on": false
+  },
+  {
+    "message_id": "<samkitmehtallm/All-In-Capital/check-suites/CS_kwDOV57P-88AAAAhQQcoxQ/1798653514@github.com>",
+    "direction": "in",
+    "at": "2026-12-30T20:40:58.130857+00:00",
+    "from_address": "\"samkitmehtallm\" <notifications@github.com>",
+    "to_address": "samkit_mehta@pg27.mesaschool.co",
+    "subject": "[samkitmehtallm/All-In-Capital] Run failed: Drain the application\r\n queue - main (c793790)",
+    "verified": false,
+    "acted_on": false
+  },
+  {
+    "message_id": "<20261230200300.8247b90807008bee@cio127276.supabase.com>",
+    "direction": "in",
+    "at": "2026-12-30T20:40:58.320343+00:00",
+    "from_address": "Supabase <noreply@supabase.com>",
+    "to_address": "samkit_mehta@pg27.mesaschool.co",
+    "subject": "Your $75 Supabase credit expires Dec 31, 2026",
+    "verified": false,
+    "acted_on": false
   }
 ]
