@@ -1108,5 +1108,15 @@
     "subject": "Invitation: Startup Call <> Shop OS 2 @ Sat Jan 2, 2027 6pm - 6:30pm\r\n (GMT+5:30) (samkit_mehta@pg27.mesaschool.co)",
     "verified": false,
     "acted_on": false
+  },
+  {
+    "message_id": "<samkitmehtallm/All-In-Capital/check-suites/CS_kwDOV57P-88AAAAhNGLZtg/1798626956@github.com>",
+    "direction": "in",
+    "at": "2026-12-30T14:04:54.022119+00:00",
+    "from_address": "\"samkitmehtallm\" <notifications@github.com>",
+    "to_address": "samkit_mehta@pg27.mesaschool.co",
+    "subject": "[samkitmehtallm/All-In-Capital] Run failed: Drain the application\r\n queue - main (c793790)",
+    "verified": false,
+    "acted_on": false
   }
 ]
