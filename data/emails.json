@@ -1208,5 +1208,25 @@
     "subject": "We hid your New Year gift in here \ud83d\udc41\ufe0f",
     "verified": false,
     "acted_on": false
+  },
+  {
+    "message_id": "<samkitmehtallm/All-In-Capital/check-suites/CS_kwDOV57P-88AAAAhWbQxfw/1798717147@github.com>",
+    "direction": "in",
+    "at": "2026-12-31T16:20:47.218308+00:00",
+    "from_address": "\"samkitmehtallm\" <notifications@github.com>",
+    "to_address": "samkit_mehta@pg27.mesaschool.co",
+    "subject": "[samkitmehtallm/All-In-Capital] Run failed: Drain the application\r\n queue - main (c793790)",
+    "verified": false,
+    "acted_on": false
+  },
+  {
+    "message_id": "<20261231114100.c88842c08e4f50c3@cio139555.bolna.ai>",
+    "direction": "in",
+    "at": "2026-12-31T16:20:47.398343+00:00",
+    "from_address": "Tanisha from Bolna <hello@bolna.ai>",
+    "to_address": "samkit_mehta@pg27.mesaschool.co",
+    "subject": "Calls from $0.04/min, plus Bolna in ChatGPT",
+    "verified": false,
+    "acted_on": false
   }
 ]
