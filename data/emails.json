@@ -1168,5 +1168,45 @@
     "subject": "[samkitmehtallm/All-In-Capital] Run failed: Drain the application\r\n queue - main (c793790)",
     "verified": false,
     "acted_on": false
+  },
+  {
+    "message_id": "<20261231020015.3a96cfaa7b1c4f4b@cio49840.mail.hunter.io>",
+    "direction": "in",
+    "at": "2026-12-31T08:10:05.299599+00:00",
+    "from_address": "James from Hunter.io <james@mail.hunter.io>",
+    "to_address": "samkit_mehta@pg27.mesaschool.co",
+    "subject": "Take Hunter with you",
+    "verified": false,
+    "acted_on": false
+  },
+  {
+    "message_id": "<mYLdSTFbSQa1R_-6iChx9w@geopod-ismtpd-42>",
+    "direction": "in",
+    "at": "2026-12-31T08:10:05.518200+00:00",
+    "from_address": "The Ken <info@the-ken.com>",
+    "to_address": "samkit_mehta@pg27.mesaschool.co",
+    "subject": "Peptide parties, expensive iPhones, Rihanna and more: The year\r\n Daybreak went on video",
+    "verified": false,
+    "acted_on": false
+  },
+  {
+    "message_id": "<samkitmehtallm/All-In-Capital/check-suites/CS_kwDOV57P-88AAAAhT4Zg_A/1798688764@github.com>",
+    "direction": "in",
+    "at": "2026-12-31T08:10:05.773289+00:00",
+    "from_address": "\"samkitmehtallm\" <notifications@github.com>",
+    "to_address": "samkit_mehta@pg27.mesaschool.co",
+    "subject": "[samkitmehtallm/All-In-Capital] Run failed: Drain the application\r\n queue - main (c793790)",
+    "verified": false,
+    "acted_on": false
+  },
+  {
+    "message_id": "<010001a2ca615945-94b855a8-1b09-4063-9793-723d7dc52a66-000000@email.amazonses.com>",
+    "direction": "in",
+    "at": "2026-12-31T08:10:06.009724+00:00",
+    "from_address": "Sloosh Wrapped <hello@mail.sloosh.ai>",
+    "to_address": "samkit_mehta@pg27.mesaschool.co",
+    "subject": "We hid your New Year gift in here \ud83d\udc41\ufe0f",
+    "verified": false,
+    "acted_on": false
   }
 ]
