@@ -1278,5 +1278,25 @@
     "subject": "[samkitmehtallm/All-In-Capital] Run failed: Drain the application\r\n queue - main (c793790)",
     "verified": false,
     "acted_on": false
+  },
+  {
+    "message_id": "<samkitmehtallm/All-In-Capital/check-suites/CS_kwDOV57P-88AAAAher842w/1798817427@github.com>",
+    "direction": "in",
+    "at": "2027-01-01T18:14:59.367184+00:00",
+    "from_address": "\"samkitmehtallm\" <notifications@github.com>",
+    "to_address": "samkit_mehta@pg27.mesaschool.co",
+    "subject": "[samkitmehtallm/All-In-Capital] Run failed: Drain the application\r\n queue - main (c793790)",
+    "verified": false,
+    "acted_on": false
+  },
+  {
+    "message_id": "<90d2i3X_RV-f3vThxLE3qA@geopod-ismtpd-1>",
+    "direction": "in",
+    "at": "2027-01-01T18:14:59.602250+00:00",
+    "from_address": "ChatGPT <noreply@email.openai.com>",
+    "to_address": "samkit_mehta@pg27.mesaschool.co",
+    "subject": "ChatGPT can help you plan your next career move",
+    "verified": false,
+    "acted_on": false
   }
 ]
