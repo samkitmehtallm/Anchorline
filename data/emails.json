@@ -1348,5 +1348,55 @@
     "subject": "[samkitmehtallm/All-In-Capital] Run failed: Drain the application\r\n queue - main (c793790)",
     "verified": false,
     "acted_on": false
+  },
+  {
+    "message_id": "<SUqbpjqsST2keORVOHqgwQ@geopod-ismtpd-8>",
+    "direction": "in",
+    "at": "2027-01-02T17:12:54.486302+00:00",
+    "from_address": "\"Mahek Gupta via Otter.ai\" <no-reply@otter.ai>",
+    "to_address": "samkit_mehta@pg27.mesaschool.co",
+    "subject": "Mahek Gupta shared Startup Call <> Shop OS 2 in Otter",
+    "verified": false,
+    "acted_on": false
+  },
+  {
+    "message_id": "<leZo5CQFQ1uZXDXbNa-c3w@geopod-ismtpd-15>",
+    "direction": "in",
+    "at": "2027-01-02T17:12:54.685699+00:00",
+    "from_address": "\"Learning @ Mesa School via Otter.ai\" <no-reply@otter.ai>",
+    "to_address": "samkit_mehta@pg27.mesaschool.co",
+    "subject": "Learning @ Mesa School shared Startup Call <> Shop OS 2 in Otter",
+    "verified": false,
+    "acted_on": false
+  },
+  {
+    "message_id": "<w5MzZ3kqQVGEUTEngSohZw@geopod-ismtpd-78>",
+    "direction": "in",
+    "at": "2027-01-02T17:12:54.871982+00:00",
+    "from_address": "\"Fred from Fireflies.ai\" <fred@fireflies.ai>",
+    "to_address": "samkit_mehta@pg27.mesaschool.co",
+    "subject": "Your meeting recap - Startup Call <> Shop OS 2",
+    "verified": false,
+    "acted_on": false
+  },
+  {
+    "message_id": "<C9r2ivE1SKuYvTSzxwzUGQ@geopod-ismtpd-7>",
+    "direction": "in",
+    "at": "2027-01-02T17:12:55.172907+00:00",
+    "from_address": "\"Mahek Gupta via Otter.ai\" <no-reply@otter.ai>",
+    "to_address": "samkit_mehta@pg27.mesaschool.co",
+    "subject": "Meeting Summary for Startup Call <> Shop OS 2",
+    "verified": false,
+    "acted_on": false
+  },
+  {
+    "message_id": "<samkitmehtallm/All-In-Capital/check-suites/CS_kwDOV57P-88AAAAhlquoGg/1798907063@github.com>",
+    "direction": "in",
+    "at": "2027-01-02T17:12:55.513928+00:00",
+    "from_address": "\"samkitmehtallm\" <notifications@github.com>",
+    "to_address": "samkit_mehta@pg27.mesaschool.co",
+    "subject": "[samkitmehtallm/All-In-Capital] Run failed: Drain the application\r\n queue - main (c793790)",
+    "verified": false,
+    "acted_on": false
   }
 ]
