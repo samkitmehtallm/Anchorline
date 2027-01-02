@@ -1328,5 +1328,25 @@
     "subject": "[samkitmehtallm/All-In-Capital] Run failed: Drain the application\r\n queue - main (c793790)",
     "verified": false,
     "acted_on": false
+  },
+  {
+    "message_id": "<calendar-0f852d9d-ce31-4c53-93c5-75a0d752d150@google.com>",
+    "direction": "in",
+    "at": "2027-01-02T10:52:19.092821+00:00",
+    "from_address": "Career Prep <careerprep@mesaschool.co>",
+    "to_address": "samkit_mehta@pg27.mesaschool.co",
+    "subject": "Invitation: [Offline]| BSL | ShopOS 2 <> Aditi @ Tue Jan 5, 2027\r\n 5:30pm - 6pm (GMT+5:30) (samkit_mehta@pg27.mesaschool.co)",
+    "verified": false,
+    "acted_on": false
+  },
+  {
+    "message_id": "<samkitmehtallm/All-In-Capital/check-suites/CS_kwDOV57P-88AAAAhjqEJYg/1798881423@github.com>",
+    "direction": "in",
+    "at": "2027-01-02T10:52:19.344591+00:00",
+    "from_address": "\"samkitmehtallm\" <notifications@github.com>",
+    "to_address": "samkit_mehta@pg27.mesaschool.co",
+    "subject": "[samkitmehtallm/All-In-Capital] Run failed: Drain the application\r\n queue - main (c793790)",
+    "verified": false,
+    "acted_on": false
   }
 ]
